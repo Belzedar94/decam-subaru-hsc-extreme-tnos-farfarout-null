@@ -1,0 +1,23 @@
+# version=2017
+# observatory
+! mpcCode T09
+! name Subaru Telescope, Maunakea (Hyper Suprime-Cam)
+# submitter
+! name D. Jimenez Alba
+# observers
+! name Subaru HSC-SSP PDR3 UltraDeep COSMOS
+# measurers
+! name D. Jimenez Alba (Claudestronomy 2 Offline Pipeline v4)
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+provID     |trkSub |mode|stn|obsTime                |ra        |dec       |rmsRA|rmsDec|astCat|mag   |rmsMag|band|photCat|notes|remarks
+           |COS1401|CCD |T09|2014-03-27T08:32:34.07Z|150.377691| +2.436593| 0.05|  0.05|PS1   | 26.45|  0.07|i   |PS1    |K    |Subaru HSC-SSP PDR3 Tract 9813 patch 3,5 N1 (24 usable warps, span=2.96h, TAI-35s UTC)
+           |COS1401|CCD |T09|2014-03-28T11:44:05.58Z|150.361713| +2.446484| 0.13|  0.13|PS1   | 25.80|  0.20|i   |PS1    |K    |Subaru HSC-SSP PDR3 Tract 9813 patch 3,5 N2 (6 usable warps, span=0.90h, TAI-35s UTC)
+           |COS1402|CCD |T09|2014-03-27T08:32:34.07Z|150.086592| +2.074033| 0.05|  0.05|PS1   | 26.01|  0.10|i   |PS1    |K    |Subaru HSC-SSP PDR3 Tract 9813 patch 5,3 N1 (27 usable warps, span=2.96h, TAI-35s UTC)
+           |COS1402|CCD |T09|2014-03-28T11:44:05.58Z|150.070718| +2.082947| 0.09|  0.09|PS1   | 26.32|  0.18|i   |PS1    |K    |Subaru HSC-SSP PDR3 Tract 9813 patch 5,3 N2 (6 usable warps, span=0.90h, TAI-35s UTC)
+           |COS1403|CCD |T09|2014-03-27T08:32:34.07Z|150.716681| +2.284195| 0.05|  0.05|PS1   | 26.49|  0.09|i   |PS1    |K    |Subaru HSC-SSP PDR3 Tract 9813 patch 2,4 N1 (22 usable warps, span=2.96h, TAI-35s UTC)
+           |COS1403|CCD |T09|2014-03-28T11:44:05.58Z|150.702449| +2.292743| 0.08|  0.08|PS1   | 26.08|  0.15|i   |PS1    |K    |Subaru HSC-SSP PDR3 Tract 9813 patch 2,4 N2 (7 usable warps, span=0.90h, TAI-35s UTC)
+           |COS1405|CCD |T09|2014-03-27T08:32:34.07Z|150.661642| +2.154959| 0.05|  0.05|PS1   | 26.58|  0.09|i   |PS1    |K    |Subaru HSC-SSP PDR3 Tract 9813 patch 2,4 N1 (28 usable warps, span=2.96h, TAI-35s UTC)
+           |COS1405|CCD |T09|2014-03-28T11:44:05.58Z|150.645387| +2.164711| 0.16|  0.16|PS1   | 26.03|  0.17|i   |PS1    |K    |Subaru HSC-SSP PDR3 Tract 9813 patch 2,4 N2 (7 usable warps, span=0.90h, TAI-35s UTC)

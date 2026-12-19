@@ -1,0 +1,26 @@
+# version=2017
+# observatory
+! mpcCode W84
+! name Cerro Tololo Inter-American Observatory, DECam
+# submitter
+! name D. Jimenez Alba
+# observers
+! name Archival NOIRLab DECam Community Pipeline
+# measurers
+! name D. Jimenez Alba (Claudestronomy 2 Offline Pipeline v4)
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+provID     |trkSub |mode|stn|obsTime                |ra        |dec       |rmsRA|rmsDec|astCat|mag   |rmsMag|band|photCat|notes|remarks
+2015 UH87  |       |CCD |W84|2024-08-10T02:27:21.57Z|327.090979|-22.268050| 0.16|  0.16|Gaia3 | 25.01|  0.23|r   |PS1    |     |Single-night DECam r (1f, span=0.00h, EXPNUM=1317786) Gaia DR3 tied
+2015 UH87  |       |CCD |W84|2024-08-28T02:56:09.02Z|326.888114|-22.335240| 0.17|  0.17|Gaia3 | 24.28|  0.22|r   |PS1    |     |Single-night DECam r (1f, span=0.00h, EXPNUM=1322355) Gaia DR3 tied
+2015 UH87  |       |CCD |W84|2024-09-03T01:48:00.27Z|326.823090|-22.354544| 0.18|  0.18|Gaia3 | 24.10|  0.23|r   |PS1    |K    |Single-night DECam r (2f, span=1.29h, EXPNUM=1324020,1324042) Gaia DR3 tied
+2015 UH87  |       |CCD |W84|2024-09-09T01:23:40.16Z|326.759487|-22.372235| 0.11|  0.11|Gaia3 | 23.91|  0.17|r   |PS1    |K    |Single-night DECam r (2f, span=1.30h, EXPNUM=1326040,1326062) Gaia DR3 tied
+2015 UH87  |       |CCD |W84|2024-09-21T02:39:38.43Z|326.641351|-22.401135| 0.16|  0.16|Gaia3 | 23.43|  0.23|r   |PS1    |     |Single-night DECam r (1f, span=0.00h, EXPNUM=1328541) Gaia DR3 tied
+2015 UH87  |       |CCD |W84|2024-09-27T00:47:23.48Z|326.589384|-22.411786| 0.12|  0.12|Gaia3 | 24.04|  0.17|r   |PS1    |     |Single-night DECam r (1f, span=0.00h, EXPNUM=1330263) Gaia DR3 tied
+2015 UH87  |       |CCD |W84|2024-09-30T01:14:51.10Z|326.564727|-22.416228| 0.17|  0.17|Gaia3 | 24.24|  0.24|r   |PS1    |     |Single-night DECam r (1f, span=0.00h, EXPNUM=1331059) Gaia DR3 tied
+2015 UH87  |       |CCD |W84|2024-10-03T01:31:36.88Z|326.541475|-22.420112| 0.10|  0.10|Gaia3 | 24.48|  0.14|r   |PS1    |K    |Single-night DECam r (2f, span=1.29h, EXPNUM=1331824,1331846) Gaia DR3 tied
+2015 UH87  |       |CCD |W84|2024-11-26T01:49:06.43Z|326.417545|-22.373105| 0.16|  0.16|Gaia3 | 24.70|  0.23|r   |PS1    |K    |Single-night DECam r (2f, span=0.23h, EXPNUM=1342977,1342981) Gaia DR3 tied
+2016 TP120 |       |CCD |W84|2023-01-18T03:09:47.77Z| 48.938649|-15.860546| 0.20|  0.22|Gaia3 | 23.93|  0.25|r   |PS1    |K    |20-exposure DECam rzi track normal point (36.01d span) eval at night EXPNUM=1165171 Gaia DR3 tied
+2023 PW4   |       |CCD |W84|2022-07-05T08:52:34.53Z|335.123190| -4.226203| 0.10|  0.10|Gaia3 | 24.58|  0.24|r   |PS1    |K    |Same-night sequential DECam 2022-07-05 36f PSF-matched z+r+i stack (span=3.52h) with common-pixel r mag; Gaia DR3 tied

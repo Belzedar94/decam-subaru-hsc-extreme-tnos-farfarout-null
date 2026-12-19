@@ -1,0 +1,424 @@
+{
+  "generated_utc": "2026-12-19T03:22:17Z",
+  "host_environment": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.12.0",
+    "numpy": "2.3.5",
+    "scipy": "1.18.0",
+    "astropy": "8.0.3",
+    "torch": "2.7.1+cu118",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3080"
+  },
+  "upstream_script_digests": {
+    "extract_90_v3_decam.py": {
+      "sha256": "6795ea7b085d96f0d1b2dde0b42eb979ab8f2f85ccd906138a869d51728b01a3",
+      "bytes": 48050
+    },
+    "extract_90_v3_hsc.py": {
+      "sha256": "9ca733991e9da8cd3a897b523b18846b737be57623cf8a3b54574bd62c4f1ac0",
+      "bytes": 76864
+    },
+    "gpu_44_hsc_cosmos2014_ultradistant_v3_calexp.py": {
+      "sha256": "4609523dfddf368ceb089c65db15f7e0db4ab4b888226ec66d053f383565d670",
+      "bytes": 28513
+    },
+    "build_v4_inputs.py": {
+      "sha256": "a22d889de63f45bcf4a51eee6231e0c6a93974bb4315f27ae5d6023c53ebb9ae",
+      "bytes": 51695
+    },
+    "refresh_gate_v0_v4.py": {
+      "sha256": "1a0d14137e808682c7dc23408b1e07715c0379b8d15923ce7763525a97e9f824",
+      "bytes": 25104
+    }
+  },
+  "hsc_checkpoint_provenance": [
+    {
+      "patch": "3,5",
+      "checkpoint_file": "v3_patch_3_5.json",
+      "sha256": "265bf0f6d0a82c88c39e8a02e72f008130334bc65d0e572fef694ad3bc98d829",
+      "mtime_utc": "2026-12-18T23:10:52Z",
+      "calexp_i_sha256": "1caebdf25e839120caacf033cf9d5d3d4241d0fd915bc554596c48d38dc73bc6",
+      "n_warps_full_file_sha256": 38,
+      "n_warps_http_range_header_only": 0
+    },
+    {
+      "patch": "5,3",
+      "checkpoint_file": "v3_patch_5_3.json",
+      "sha256": "6b05cba298f6b931acccb1526a95549a89e5d681acb337a731c56985c8ae7890",
+      "mtime_utc": "2026-12-18T23:23:20Z",
+      "calexp_i_sha256": "e465aba4621ceb94b5d36c75b75f3a6634dd662607e680d061e25c9e9b96e4c2",
+      "n_warps_full_file_sha256": 38,
+      "n_warps_http_range_header_only": 0
+    },
+    {
+      "patch": "2,4",
+      "checkpoint_file": "v3_patch_2_4.json",
+      "sha256": "7948b27fa1158bd89a1ab054368e59871451a435c4a6ed056b98dae45131afe0",
+      "mtime_utc": "2026-12-18T23:32:47Z",
+      "calexp_i_sha256": "79416dac7fb3dd5a21a5bddadecab83600e3ce0e0b7533bcf120a8759294aead",
+      "n_warps_full_file_sha256": 38,
+      "n_warps_http_range_header_only": 0
+    },
+    {
+      "patch": "2,5",
+      "checkpoint_file": "v3_patch_2_5.json",
+      "sha256": "728600bb04e2bf591aa76c39f1edde2c6afe69d075090a331bfedefecb401323",
+      "mtime_utc": "2026-12-18T23:42:47Z",
+      "calexp_i_sha256": "e7a8a327fa6e61a648dade76e1150d41f32105712c2936a8cd755e484dffb7af",
+      "n_warps_full_file_sha256": 38,
+      "n_warps_http_range_header_only": 0
+    },
+    {
+      "patch": "3,3",
+      "checkpoint_file": "v3_patch_3_3.json",
+      "sha256": "20dfbe30bd7c306041d1e58567f1a3e8b25b292d1f1bc69f0cc8b81824a580e7",
+      "mtime_utc": "2026-12-18T23:52:59Z",
+      "calexp_i_sha256": "1bbfbd812715d8d72d927971c3f571bafb5541fa4549e39b065829352bf1ce0e",
+      "n_warps_full_file_sha256": 38,
+      "n_warps_http_range_header_only": 0
+    },
+    {
+      "patch": "6,3",
+      "checkpoint_file": "v3_patch_6_3.json",
+      "sha256": "da1a10303859f72026262f7479eae09f93f9780f93b6ee17a47c6fc22577cc5b",
+      "mtime_utc": "2026-12-19T00:03:26Z",
+      "calexp_i_sha256": "fd6cb1ad77ea47095a914837501eefb7fac8f8b1689518a85c6e297744fcacb6",
+      "n_warps_full_file_sha256": 38,
+      "n_warps_http_range_header_only": 0
+    },
+    {
+      "patch": "3,4",
+      "checkpoint_file": "v3_patch_3_4.json",
+      "sha256": "bb36c97fa901e2c1dc4d7ee724f0aa92830d779202b35188aa08996742ea7dd5",
+      "mtime_utc": "2026-12-19T00:14:22Z",
+      "calexp_i_sha256": "e94f9f28391c3cc6e252f70d24a4406094c7b28a8d13a62c17b0ee49e5642b0b",
+      "n_warps_full_file_sha256": 0,
+      "n_warps_http_range_header_only": 38
+    },
+    {
+      "patch": "4,4",
+      "checkpoint_file": "v3_patch_4_4.json",
+      "sha256": "5c0b1cb78d64512a62dace18d721c3b6569de2996be80def615734c4bcc10cf9",
+      "mtime_utc": "2026-12-19T00:25:27Z",
+      "calexp_i_sha256": "a55f689a9b7966e8b99b8f178e7a0814f2cdb05142fc1ec9524cb13940013385",
+      "n_warps_full_file_sha256": 0,
+      "n_warps_http_range_header_only": 38
+    },
+    {
+      "patch": "5,4",
+      "checkpoint_file": "v3_patch_5_4.json",
+      "sha256": "cd19d9dfa4ecdd3e96f6f732ab036aacc8df0ce683fb40d8698454dc345e027e",
+      "mtime_utc": "2026-12-19T00:34:50Z",
+      "calexp_i_sha256": "594d0be26403d97c840673b614fb609f08759bf13e9b282f0f988521e694f364",
+      "n_warps_full_file_sha256": 0,
+      "n_warps_http_range_header_only": 38
+    },
+    {
+      "patch": "4,3",
+      "checkpoint_file": "v3_patch_4_3.json",
+      "sha256": "8f101520512a0299d39507b88e952dc763a2e12c77938d2cd0686f47780541d4",
+      "mtime_utc": "2026-12-19T00:43:35Z",
+      "calexp_i_sha256": "a7ac87d4a79861384a26d18b138ab22b99f978273ffd80ec483df22354d667bb",
+      "n_warps_full_file_sha256": 0,
+      "n_warps_http_range_header_only": 38
+    },
+    {
+      "patch": "4,5",
+      "checkpoint_file": "v3_patch_4_5.json",
+      "sha256": "d64709017bebf842d92a90c154b219b23e8179321f82129318f5ceb1200d9b0a",
+      "mtime_utc": "2026-12-19T00:52:32Z",
+      "calexp_i_sha256": "8314787a74ea161fb841779ab5fdb9cab8af5c8dc30e8b3fb7997f074169611f",
+      "n_warps_full_file_sha256": 0,
+      "n_warps_http_range_header_only": 38
+    },
+    {
+      "patch": "5,5",
+      "checkpoint_file": "v3_patch_5_5.json",
+      "sha256": "016f164c3a5e9bad8ca16a3e97230150f996ec174795300ea92e280608adea4a",
+      "mtime_utc": "2026-12-19T01:01:23Z",
+      "calexp_i_sha256": "23b166ee13b1ae1fa402eb6c103356d705aae8dd1feb9ea26adb21deeb64f70d",
+      "n_warps_full_file_sha256": 0,
+      "n_warps_http_range_header_only": 38
+    },
+    {
+      "patch": "6,4",
+      "checkpoint_file": "v3_patch_6_4.json",
+      "sha256": "50460b5f05673d1d883ed57aaf394fea641237be19d4f948dd50f0fe87b83c7e",
+      "mtime_utc": "2026-12-19T01:09:57Z",
+      "calexp_i_sha256": "17f0b0859f5d2df87dc4d458de9f56d85e07b2408bcb1611b299679d3a38c8c2",
+      "n_warps_full_file_sha256": 38,
+      "n_warps_http_range_header_only": 0
+    },
+    {
+      "patch": "4,2",
+      "checkpoint_file": "v3_patch_4_2.json",
+      "sha256": "a319ddbabe613bf64c9bbf18bfc4ec01b2b1e2098ef54df462db18ddc0c813f1",
+      "mtime_utc": "2026-12-19T01:18:53Z",
+      "calexp_i_sha256": "7487a386014665a30b5eede7a899059e3f056daf06847472d903f0de9e10d705",
+      "n_warps_full_file_sha256": 0,
+      "n_warps_http_range_header_only": 38
+    },
+    {
+      "patch": "4,6",
+      "checkpoint_file": "v3_patch_4_6.json",
+      "sha256": "a6c72ef3813860ac83a419b6f05e286c258fc3c3e0df1bde6961be19bbd6c0ac",
+      "mtime_utc": "2026-12-19T01:27:53Z",
+      "calexp_i_sha256": "797d5d42d586978d1e0eb4b252db22739174b9b6ebf85da48813866beecdf57c",
+      "n_warps_full_file_sha256": 0,
+      "n_warps_http_range_header_only": 38
+    },
+    {
+      "patch": "2,3",
+      "checkpoint_file": "v3_patch_2_3.json",
+      "sha256": "e0263b38ca6b8c949aa2a62c3102a31418d4d519c1132b7c894438acf5656804",
+      "mtime_utc": "2026-12-19T01:36:34Z",
+      "calexp_i_sha256": "93349b88ff96237a80faff4f87a2e12a76919a3df8e7ad8854a89ea7dce5e700",
+      "n_warps_full_file_sha256": 0,
+      "n_warps_http_range_header_only": 38
+    }
+  ],
+  "hsc_608_warp_inventory_accounting": {
+    "total_warps": 608,
+    "n_warps_with_full_file_sha256": 266,
+    "n_warps_http_range_read_no_full_digest": 342,
+    "honest_provenance_note": "266/608 warps (across 7 full-download patches) carry full-file SHA-256 digests; the remaining 342/608 warps were read via HTTP range slices (HDU 1/2 headers + image blocks) and record exact URLs, visit IDs, DATE-AVG TAI/UTC timestamps, and mad_zp27 without claiming full-file byte identity."
+  },
+  "hsc_empirical_psf_methodology": {
+    "kernel_shape": [
+      21,
+      21
+    ],
+    "truncation_radius_px": 9.5,
+    "negative_pixel_clipping": true,
+    "per_visit_star_cap": 30,
+    "fallback_rule": "If fewer than 5 isolated Gaia DR3 stellar cutouts survive or normalization fails on a visit, planting falls back to the patch-night empirical 21x21 median stellar PSF kernel.",
+    "per_visit_fallback_flag_status": "Per-visit fallback flags were not individually logged during the 16-patch GPU extraction; fallback behavior and wing-truncation at 9.5 px are disclosed explicitly here rather than claiming unverified full-wing preservation on every visit.",
+    "patch_night_summaries_32": [
+      {
+        "patch": "3,5",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.569,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "3,5",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.757,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "5,3",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.563,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "5,3",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.763,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "2,4",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.567,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "2,4",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.75,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "2,5",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.57,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "2,5",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.754,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "3,3",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.565,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "3,3",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.747,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "6,3",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.572,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "6,3",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.762,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "3,4",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.564,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "3,4",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.753,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "4,4",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.564,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "4,4",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.756,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "5,4",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.57,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "5,4",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.756,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "4,3",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.564,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "4,3",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.755,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "4,5",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.568,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "4,5",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.753,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "5,5",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.57,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "5,5",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.754,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "6,4",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.574,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "6,4",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.762,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "4,2",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.562,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "4,2",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.764,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "4,6",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.575,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "4,6",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.749,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "2,3",
+        "night": "N1",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.563,
+        "wing_frac_5_9p5px": null
+      },
+      {
+        "patch": "2,3",
+        "night": "N2",
+        "n_gaia_stars": null,
+        "fwhm_geom_as": 0.752,
+        "wing_frac_5_9p5px": null
+      }
+    ]
+  }
+}

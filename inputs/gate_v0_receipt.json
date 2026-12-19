@@ -1,0 +1,591 @@
+{
+  "started_utc": "2026-12-19T03:23:09Z",
+  "timestamp_utc": "2026-12-19T03:28:10Z",
+  "scope_statement": "Bounded live priority searches (MPC get-obs, MPC ITF spherical scan, SkyDex FTS5 refreshed at 2026-12-19T03:25:00Z, Recent MPECs, Zenodo API, Crossref, arXiv, SciScape, hence.pub, first-light.news) located no matching public astrometric measurements for our 2022/2023/2024 DECam archival epochs or Subaru HSC COSMOS 2014 pairs as of 2026-12-19T03:28:10Z. Bounded searches cannot exclude unpublished work, aliases, unindexed tables, or subsequent submissions. Prior inventory/catalog awareness without new astrometric measurements (live-inspected Zenodo 25112447 and 25108796) is archived verbatim below.",
+  "targets": [
+    "2015 UH87",
+    "2016 TP120",
+    "2023 PW4",
+    "HSC-COS14-01",
+    "HSC-COS14-02",
+    "HSC-COS14-03",
+    "HSC-COS14-05"
+  ],
+  "query_terms_used": [
+    "2015 UH87",
+    "2016 TP120",
+    "2023 PW4",
+    "K15U87H",
+    "K16TC0P",
+    "K23P04W",
+    "HSC-COS14",
+    "HSC COSMOS 2014 TNO",
+    "Subaru COSMOS TNO"
+  ],
+  "mpc_get_obs": {
+    "2015 UH87": {
+      "started_utc": "2026-12-19T03:23:09Z",
+      "finished_utc": "2026-12-19T03:23:10Z",
+      "http_status": 200,
+      "n_mpc_rows": 15,
+      "sha256_prefix": "3c3ff61cc43caa65"
+    },
+    "2016 TP120": {
+      "started_utc": "2026-12-19T03:23:10Z",
+      "finished_utc": "2026-12-19T03:23:11Z",
+      "http_status": 200,
+      "n_mpc_rows": 13,
+      "sha256_prefix": "16cb230165831503"
+    },
+    "2023 PW4": {
+      "started_utc": "2026-12-19T03:23:11Z",
+      "finished_utc": "2026-12-19T03:23:12Z",
+      "http_status": 200,
+      "n_mpc_rows": 15,
+      "sha256_prefix": "37c2266d55f5d5bc"
+    }
+  },
+  "mpc_itf_live_scan": {
+    "started_utc": "2026-12-19T03:23:12Z",
+    "finished_utc": "2026-12-19T03:23:43Z",
+    "url": "https://minorplanetcenter.net/iau/ITF/itf.txt.gz",
+    "http_status": 200,
+    "last_modified": "Sat, 19 Dec 2026 02:27:16 GMT",
+    "compressed_bytes": 129228779,
+    "compressed_sha256": "4452727e1d5e1452b5644c7c98a5a6ac4e5863e551b5244685fad5b712bd6987",
+    "decompressed_sha256": "21086a178139a56766c08e122a6362ac5c9bf46f5be67ea56aa591f7733fd160",
+    "distance_metric": "exact_spherical_haversine_great_circle_arcsec",
+    "total_records": 8931338,
+    "w84_records": 1065981,
+    "t09_records": 880141,
+    "cfht568_records": 69244,
+    "w84_same_window_comparisons": 361,
+    "w84_hits_within_120as": 0,
+    "w84_min_sep_as": 822.55,
+    "hsc_same_date_comparisons": 21548,
+    "hsc_hits_within_120as": 0,
+    "hsc_min_sep_as": 225417.7
+  },
+  "skydex_refresh_started_utc": "2026-12-19T03:23:43Z",
+  "skydex_refresh_finished_utc": "2026-12-19T03:25:00Z",
+  "skydex_refresh_meta": {
+    "main": "5f424ba1d765e0d46a4947881a893111ed57a901",
+    "sparse_main": "980ba8289d2f819535514c2bda86e46c10cb3dcc",
+    "updated": 1797650687.9386466,
+    "findings": 1620,
+    "followups": 662,
+    "open_prs": 2,
+    "pr_markdown": 2,
+    "missing": [],
+    "github_queries": 11
+  },
+  "skydex_fts5_hits": {
+    "2015 UH87": [],
+    "2016 TP120": [],
+    "2023 PW4": [],
+    "K15U87H": [],
+    "K16TC0P": [],
+    "K23P04W": [],
+    "HSC-COS14": [],
+    "HSC-COS14-01": [],
+    "HSC-COS14-02": [],
+    "HSC-COS14-03": [],
+    "HSC-COS14-05": [],
+    "Tract 9813": [],
+    "Subaru COSMOS TNO": [],
+    "HSC COSMOS 2014 TNO": []
+  },
+  "web_registries": {
+    "skydex_llms_txt": {
+      "started_utc": "2026-12-19T03:25:00Z",
+      "finished_utc": "2026-12-19T03:25:01Z",
+      "url": "https://skydex.org/llms.txt",
+      "http_status": 200,
+      "bytes": 516659,
+      "sha256_prefix": "2d5ab9d1146af857",
+      "target_matches": []
+    },
+    "recent_mpecs": {
+      "started_utc": "2026-12-19T03:25:01Z",
+      "finished_utc": "2026-12-19T03:25:01Z",
+      "url": "https://minorplanetcenter.net/mpec/RecentMPECs.html",
+      "http_status": 200,
+      "bytes": 28759,
+      "sha256_prefix": "cedf38d4464087af",
+      "target_matches": []
+    },
+    "hence_sitemap": {
+      "started_utc": "2026-12-19T03:25:01Z",
+      "finished_utc": "2026-12-19T03:25:04Z",
+      "url": "https://www.hence.pub/sitemap.xml",
+      "http_status": 200,
+      "bytes": 11503,
+      "sha256_prefix": "7ed2d3eb21367cd7",
+      "target_matches": []
+    },
+    "first_light_news": {
+      "started_utc": "2026-12-19T03:25:04Z",
+      "finished_utc": "2026-12-19T03:25:06Z",
+      "url": "https://first-light.news/",
+      "http_status": 200,
+      "bytes": 200883,
+      "sha256_prefix": "1e7f7e682bdc3d56",
+      "target_matches": []
+    },
+    "sciscape_root": {
+      "started_utc": "2026-12-19T03:25:06Z",
+      "finished_utc": "2026-12-19T03:25:07Z",
+      "url": "https://sciscape.io/",
+      "http_status": 200,
+      "bytes": 156239,
+      "sha256_prefix": "5a253d6b9709b676",
+      "target_matches": []
+    }
+  },
+  "sciscape_api": {
+    "2015 UH87": {
+      "started_utc": "2026-12-19T03:25:07Z",
+      "finished_utc": "2026-12-19T03:25:07Z",
+      "http_status": 200,
+      "n_results": 0
+    },
+    "2016 TP120": {
+      "started_utc": "2026-12-19T03:25:35Z",
+      "finished_utc": "2026-12-19T03:25:36Z",
+      "http_status": 200,
+      "n_results": 0
+    },
+    "2023 PW4": {
+      "started_utc": "2026-12-19T03:25:46Z",
+      "finished_utc": "2026-12-19T03:25:46Z",
+      "http_status": 200,
+      "n_results": 0
+    },
+    "K15U87H": {
+      "started_utc": "2026-12-19T03:25:52Z",
+      "finished_utc": "2026-12-19T03:25:53Z",
+      "http_status": 200,
+      "n_results": 0
+    },
+    "K16TC0P": {
+      "started_utc": "2026-12-19T03:26:01Z",
+      "finished_utc": "2026-12-19T03:26:01Z",
+      "http_status": 200,
+      "n_results": 0
+    },
+    "K23P04W": {
+      "started_utc": "2026-12-19T03:26:19Z",
+      "finished_utc": "2026-12-19T03:26:19Z",
+      "http_status": 200,
+      "n_results": 0
+    },
+    "HSC-COS14": {
+      "started_utc": "2026-12-19T03:26:35Z",
+      "finished_utc": "2026-12-19T03:26:35Z",
+      "http_status": 200,
+      "n_results": 0
+    },
+    "HSC COSMOS 2014 TNO": {
+      "started_utc": "2026-12-19T03:26:50Z",
+      "finished_utc": "2026-12-19T03:26:51Z",
+      "http_status": 200,
+      "n_results": 0
+    },
+    "Subaru COSMOS TNO": {
+      "started_utc": "2026-12-19T03:27:07Z",
+      "finished_utc": "2026-12-19T03:27:07Z",
+      "http_status": 200,
+      "n_results": 0
+    }
+  },
+  "zenodo_exact_api": {
+    "2015 UH87": {
+      "started_utc": "2026-12-19T03:25:07Z",
+      "finished_utc": "2026-12-19T03:25:09Z",
+      "http_status": 200,
+      "total_hits": 0,
+      "records": []
+    },
+    "2016 TP120": {
+      "started_utc": "2026-12-19T03:25:36Z",
+      "finished_utc": "2026-12-19T03:25:37Z",
+      "http_status": 200,
+      "total_hits": 0,
+      "records": []
+    },
+    "2023 PW4": {
+      "started_utc": "2026-12-19T03:25:46Z",
+      "finished_utc": "2026-12-19T03:25:47Z",
+      "http_status": 200,
+      "total_hits": 0,
+      "records": []
+    },
+    "K15U87H": {
+      "started_utc": "2026-12-19T03:25:53Z",
+      "finished_utc": "2026-12-19T03:25:54Z",
+      "http_status": 200,
+      "total_hits": 0,
+      "records": []
+    },
+    "K16TC0P": {
+      "started_utc": "2026-12-19T03:26:01Z",
+      "finished_utc": "2026-12-19T03:26:02Z",
+      "http_status": 200,
+      "total_hits": 0,
+      "records": []
+    },
+    "K23P04W": {
+      "started_utc": "2026-12-19T03:26:19Z",
+      "finished_utc": "2026-12-19T03:26:21Z",
+      "http_status": 200,
+      "total_hits": 0,
+      "records": []
+    },
+    "HSC-COS14": {
+      "started_utc": "2026-12-19T03:26:35Z",
+      "finished_utc": "2026-12-19T03:26:36Z",
+      "http_status": 200,
+      "total_hits": 0,
+      "records": []
+    },
+    "HSC COSMOS 2014 TNO": {
+      "started_utc": "2026-12-19T03:26:51Z",
+      "finished_utc": "2026-12-19T03:26:51Z",
+      "http_status": 200,
+      "total_hits": 0,
+      "records": []
+    },
+    "Subaru COSMOS TNO": {
+      "started_utc": "2026-12-19T03:27:07Z",
+      "finished_utc": "2026-12-19T03:27:08Z",
+      "http_status": 200,
+      "total_hits": 0,
+      "records": []
+    }
+  },
+  "zenodo_25157200": {
+    "record_id": 25157200,
+    "description": "Catalogue of trans-Neptunian objects linked in public archival imaging (supplementary tables) (Giorgi, F., 10.5281/zenodo.25157200)",
+    "started_utc": "2026-12-19T03:27:24Z",
+    "data_rows": 30267,
+    "matches": [],
+    "positive_control_2017_dn170": true,
+    "http_status": 200,
+    "s5_csv_file": "Table_S5_linked_detections.csv",
+    "s5_sha256_prefix": "1bf9fbdf41860dc0",
+    "total_lines_incl_header": 30268,
+    "finished_utc": "2026-12-19T03:27:28Z",
+    "s1_csv_file": "Table_S1_catalogue.csv",
+    "s1_sha256_prefix": "7da701c6a22fd9e2",
+    "s1_total_lines_incl_header": 2231,
+    "s1_data_rows": 2230,
+    "s1_matches": []
+  },
+  "prior_inventory_live_verified": [
+    {
+      "record_id": 25112447,
+      "live_inspection": {
+        "record_id": 25112447,
+        "started_utc": "2026-12-19T03:28:05Z",
+        "target_file_sub": "hsc_archival_inventory.csv",
+        "matches": [
+          {
+            "token": "2023 PW4",
+            "row": {
+              "designation": "2023 PW4",
+              "mpc_oppositions": "2",
+              "status": "unsecured_1_2opp",
+              "a_au": "119.54",
+              "e": "0.6912",
+              "q_au": "36.92",
+              "r_now_au": "74.24",
+              "H_mag": "6.05",
+              "v_opp_est": "24.73",
+              "hsc_new_exposures": "13",
+              "hsc_deep_exposures": "0",
+              "hsc_new_years": "2025",
+              "cfht_new_exposures": "12",
+              "decam_deep_exposures": "109",
+              "sample_hsc_frame_ids": ""
+            }
+          }
+        ],
+        "api_http_status": 200,
+        "archive_checked": "zenodo_source_bundle.tar.gz",
+        "archive_sha256_prefix": "5816028f50b6b9f8",
+        "file_checked": "data/hsc_archival_inventory.csv",
+        "file_sha256_prefix": "9159c28417a8a4bb",
+        "total_data_rows": 32,
+        "finished_utc": "2026-12-19T03:28:07Z"
+      },
+      "nature": "Archival exposure inventory listing 2023 PW4; contains no DECam 2022 astrometric measurements or orbit extensions.",
+      "disqualifies_new_measurements": false
+    },
+    {
+      "record_id": 25108796,
+      "live_inspection": {
+        "record_id": 25108796,
+        "started_utc": "2026-12-19T03:28:07Z",
+        "target_file_sub": "mpc_distant_catalog.csv",
+        "matches": [
+          {
+            "token": "K15U87H",
+            "row": {
+              "packed": "K15U87H",
+              "a_au": "62.5139",
+              "q_au": "34.2258",
+              "inc_deg": "12.1318",
+              "H_mpc": "6.02"
+            }
+          },
+          {
+            "token": "K16TC0P",
+            "row": {
+              "packed": "K16TC0P",
+              "a_au": "170.2877",
+              "q_au": "40.1627",
+              "inc_deg": "32.6269",
+              "H_mpc": "7.00"
+            }
+          },
+          {
+            "token": "K23P04W",
+            "row": {
+              "packed": "K23P04W",
+              "a_au": "119.9497",
+              "q_au": "36.7747",
+              "inc_deg": "21.7950",
+              "H_mpc": "6.05"
+            }
+          }
+        ],
+        "api_http_status": 200,
+        "archive_checked": "zenodo_source_bundle.tar.gz",
+        "archive_sha256_prefix": "e4733a4c84844c0d",
+        "file_checked": "data/mpc_distant_catalog.csv",
+        "file_sha256_prefix": "019b74a229bdb3fc",
+        "total_data_rows": 8746,
+        "finished_utc": "2026-12-19T03:28:10Z"
+      },
+      "nature": "Published MPC distant-object orbit compilation listing all three packed designations (K15U87H, K16TC0P, K23P04W); contains no 2022/2023/2024 DECam archival recovery astrometry.",
+      "disqualifies_new_measurements": false
+    }
+  ],
+  "crossref": {
+    "2015 UH87": {
+      "started_utc": "2026-12-19T03:25:09Z",
+      "finished_utc": "2026-12-19T03:25:10Z",
+      "http_status": 200,
+      "inspected_rows": 20,
+      "exact_hits": 0,
+      "dois": []
+    },
+    "2016 TP120": {
+      "started_utc": "2026-12-19T03:25:37Z",
+      "finished_utc": "2026-12-19T03:25:38Z",
+      "http_status": 200,
+      "inspected_rows": 20,
+      "exact_hits": 0,
+      "dois": []
+    },
+    "2023 PW4": {
+      "started_utc": "2026-12-19T03:25:47Z",
+      "finished_utc": "2026-12-19T03:25:47Z",
+      "http_status": 200,
+      "inspected_rows": 20,
+      "exact_hits": 0,
+      "dois": []
+    },
+    "K15U87H": {
+      "started_utc": "2026-12-19T03:25:54Z",
+      "finished_utc": "2026-12-19T03:25:54Z",
+      "http_status": 200,
+      "inspected_rows": 0,
+      "exact_hits": 0,
+      "dois": []
+    },
+    "K16TC0P": {
+      "started_utc": "2026-12-19T03:26:02Z",
+      "finished_utc": "2026-12-19T03:26:03Z",
+      "http_status": 200,
+      "inspected_rows": 0,
+      "exact_hits": 0,
+      "dois": []
+    },
+    "K23P04W": {
+      "started_utc": "2026-12-19T03:26:21Z",
+      "finished_utc": "2026-12-19T03:26:22Z",
+      "http_status": 200,
+      "inspected_rows": 0,
+      "exact_hits": 0,
+      "dois": []
+    },
+    "HSC-COS14": {
+      "started_utc": "2026-12-19T03:26:36Z",
+      "finished_utc": "2026-12-19T03:26:37Z",
+      "http_status": 200,
+      "inspected_rows": 20,
+      "exact_hits": 0,
+      "dois": []
+    },
+    "HSC COSMOS 2014 TNO": {
+      "started_utc": "2026-12-19T03:26:51Z",
+      "finished_utc": "2026-12-19T03:26:52Z",
+      "http_status": 200,
+      "inspected_rows": 20,
+      "exact_hits": 0,
+      "dois": []
+    },
+    "Subaru COSMOS TNO": {
+      "started_utc": "2026-12-19T03:27:08Z",
+      "finished_utc": "2026-12-19T03:27:09Z",
+      "http_status": 200,
+      "inspected_rows": 20,
+      "exact_hits": 0,
+      "dois": []
+    }
+  },
+  "arxiv": {
+    "2015 UH87": {
+      "started_utc": "2026-12-19T03:25:10Z",
+      "finished_utc": "2026-12-19T03:25:35Z",
+      "error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=25)"
+    },
+    "2016 TP120": {
+      "started_utc": "2026-12-19T03:25:38Z",
+      "finished_utc": "2026-12-19T03:25:46Z",
+      "http_status": 200,
+      "n_entries": 0
+    },
+    "2023 PW4": {
+      "started_utc": "2026-12-19T03:25:47Z",
+      "finished_utc": "2026-12-19T03:25:52Z",
+      "http_status": 200,
+      "n_entries": 0
+    },
+    "K15U87H": {
+      "started_utc": "2026-12-19T03:25:54Z",
+      "finished_utc": "2026-12-19T03:26:01Z",
+      "http_status": 200,
+      "n_entries": 0
+    },
+    "K16TC0P": {
+      "started_utc": "2026-12-19T03:26:03Z",
+      "finished_utc": "2026-12-19T03:26:19Z",
+      "http_status": 200,
+      "n_entries": 0
+    },
+    "K23P04W": {
+      "started_utc": "2026-12-19T03:26:22Z",
+      "finished_utc": "2026-12-19T03:26:35Z",
+      "http_status": 200,
+      "n_entries": 0
+    },
+    "HSC-COS14": {
+      "started_utc": "2026-12-19T03:26:37Z",
+      "finished_utc": "2026-12-19T03:26:50Z",
+      "http_status": 200,
+      "n_entries": 0
+    },
+    "HSC COSMOS 2014 TNO": {
+      "started_utc": "2026-12-19T03:26:52Z",
+      "finished_utc": "2026-12-19T03:27:07Z",
+      "http_status": 200,
+      "n_entries": 0
+    },
+    "Subaru COSMOS TNO": {
+      "started_utc": "2026-12-19T03:27:09Z",
+      "finished_utc": "2026-12-19T03:27:24Z",
+      "http_status": 429,
+      "n_entries": 0
+    }
+  },
+  "horizons_historical_w84": {
+    "2015 UH87": {
+      "started_utc": "2026-12-19T03:27:29Z",
+      "finished_utc": "2026-12-19T03:27:30Z",
+      "http_status": 200,
+      "sha256_prefix": "464bba0454cec36f",
+      "mjd_utc": 60568.1666667,
+      "site": "W84",
+      "ra_deg": 326.6993008,
+      "dec_deg": -22.3875966,
+      "r_helio_au": 80.531632,
+      "delta_au": 79.678067,
+      "smaa_3sig_as": 24.38,
+      "smia_3sig_as": 2.38
+    },
+    "2016 TP120": {
+      "started_utc": "2026-12-19T03:27:30Z",
+      "finished_utc": "2026-12-19T03:27:31Z",
+      "http_status": 200,
+      "sha256_prefix": "49f2c3851dfd6ab2",
+      "mjd_utc": 59959.1666667,
+      "site": "W84",
+      "ra_deg": 48.9537002,
+      "dec_deg": -15.8835045,
+      "r_helio_au": 59.642322,
+      "delta_au": 59.392702,
+      "smaa_3sig_as": 13.675,
+      "smia_3sig_as": 2.621
+    },
+    "2023 PW4": {
+      "started_utc": "2026-12-19T03:27:31Z",
+      "finished_utc": "2026-12-19T03:27:32Z",
+      "http_status": 200,
+      "sha256_prefix": "e17e9d6fb96156c0",
+      "mjd_utc": 59765.34375,
+      "site": "W84",
+      "ra_deg": 335.1232644,
+      "dec_deg": -4.2257923,
+      "r_helio_au": 76.362636,
+      "delta_au": 75.740895,
+      "smaa_3sig_as": 28.027,
+      "smia_3sig_as": 2.043
+    }
+  },
+  "horizons_2027_x05_mpc_arc": {
+    "2015 UH87": {
+      "started_utc": "2026-12-19T03:27:32Z",
+      "finished_utc": "2026-12-19T03:27:32Z",
+      "http_status": 200,
+      "sha256_prefix": "5447b9136bb2c949",
+      "mjd_utc": 61655.0,
+      "site": "X05",
+      "ra_deg": 328.0597259,
+      "dec_deg": -22.1351307,
+      "r_helio_au": 79.875242,
+      "delta_au": 78.944769,
+      "smaa_3sig_as": 52.954,
+      "smia_3sig_as": 3.403
+    },
+    "2016 TP120": {
+      "started_utc": "2026-12-19T03:27:32Z",
+      "finished_utc": "2026-12-19T03:27:34Z",
+      "http_status": 200,
+      "sha256_prefix": "cb190f6d6542a5a6",
+      "mjd_utc": 61715.0,
+      "site": "X05",
+      "ra_deg": 54.1601474,
+      "dec_deg": -14.3951415,
+      "r_helio_au": 57.016635,
+      "delta_au": 56.182592,
+      "smaa_3sig_as": 98.494,
+      "smia_3sig_as": 6.009
+    },
+    "2023 PW4": {
+      "started_utc": "2026-12-19T03:27:34Z",
+      "finished_utc": "2026-12-19T03:27:35Z",
+      "http_status": 200,
+      "sha256_prefix": "0a969dc35bd7cfc1",
+      "mjd_utc": 61640.0,
+      "site": "X05",
+      "ra_deg": 336.5751413,
+      "dec_deg": -2.6128951,
+      "r_helio_au": 73.542075,
+      "delta_au": 72.547236,
+      "smaa_3sig_as": 474.314,
+      "smia_3sig_as": 4.777
+    }
+  }
+}

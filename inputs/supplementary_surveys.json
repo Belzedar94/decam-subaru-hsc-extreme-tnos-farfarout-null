@@ -1,0 +1,119 @@
+{
+  "rubin_fink_ddf_ultradistant_null": {
+    "description": "Rubin LSST Fink alert stream 7 Deep Drilling Fields (ECDFS, COSMOS, ELAIS-S1, XMM-LSS, EDF-S, EDFS-a, EDFS-b) blind 4-night ultra-distant (4-32 arcsec/day, r ~ 105-800 AU) linker with matched time-reversed null",
+    "n_fields": 7,
+    "n_ultradistant_4night_fwd": 0,
+    "n_ultradistant_4night_rev": 0,
+    "n_3night_fast_candidates_unconfirmed": 25,
+    "verdict": "NULL (0 confirmed ultra-distant >= 4-night tracks; 3-night fast tracks fail inner-branch rejection)"
+  },
+  "euclid_dr1_wide_lowbeta_null": {
+    "description": "Euclid DR1 low-ecliptic-latitude (|beta| < 15 deg) single-epoch / multi-visit ultra-distant mover cross-check",
+    "n_wide_lowbeta_survivors": 0,
+    "verdict": "NULL (0 ultra-distant r > 100 AU multi-epoch tracks in public Euclid DR1 catalog; EDF-N high-beta=88 deg field excluded from ecliptic TNO claims)"
+  },
+  "trackB_decam_search_denominator": {
+    "n_extreme_objects_screened": 18,
+    "confirmed_headline_locks": [
+      "2015 UH87",
+      "2016 TP120",
+      "2023 PW4"
+    ],
+    "excluded_by_gate_v0_prior_art": [
+      {
+        "des": "2017 DN170",
+        "reason": "Caught in live Zenodo record 25157200 CSV prior-art dump before any claim"
+      },
+      {
+        "des": "2026 EJ144",
+        "reason": "Caught in live Zenodo record 25112447 prior-art dump before any claim"
+      },
+      {
+        "des": "2021 RW209",
+        "reason": "Caught in live Zenodo record 25112447 prior-art dump before any claim"
+      }
+    ],
+    "held_back_sub5sig_or_single_frame_appendix": [
+      {
+        "des": "2015 TH367",
+        "r_au": 88.2,
+        "yr": 2018,
+        "snr": 4.68,
+        "reason": "Sub-5-sigma (15/16 frames positive, LO1=3.67); held back honestly from headline confirmed fleet"
+      },
+      {
+        "des": "2023 PX4",
+        "r_au": 68.5,
+        "yr": 2022,
+        "snr": 2.14,
+        "reason": "1 star-crossed night (2022-09-12) removed; blind H2 drift check gave only 2.14 sigma -> rejected"
+      },
+      {
+        "des": "2021 DK18",
+        "a_au": 861.0,
+        "q_au": 44.4,
+        "yr": 2019,
+        "snr": 5.04,
+        "reason": "Single clean 2019-03-02 VR frame (blank 2014-2018 static sky -0.36 sigma), but 2nd VR frame hit CCD gap and 2019-03-05 z had 0.75 arcsec PS1 star -> held back as single-frame candidate"
+      }
+    ],
+    "rejected_false_positives_by_controls": [
+      {
+        "des": "2024 XS49",
+        "yr": 2020,
+        "reason": "Rejected by off-epoch static-sky blink (OTHER_NIGHT_SNR=5.88; 3 PS1 stars along trajectory)"
+      },
+      {
+        "des": "2015 GR50",
+        "yr": 2018,
+        "reason": "Rejected by single-night burst / high orbital RMS (> 1.0 arcsec)"
+      },
+      {
+        "des": "2015 FG415",
+        "yr": 2017,
+        "reason": "Sub-3-sigma (S/N=2.84) and shifted null S/N=15.58 -> rejected"
+      },
+      {
+        "des": "2020 FY30",
+        "yr": 2017,
+        "reason": "Sub-3-sigma (S/N=2.74) -> rejected"
+      },
+      {
+        "des": "2020 FQ40",
+        "yr": 2018,
+        "reason": "Single-frame outlier (LO1=2.84, ODD=2.39 vs EVN=10.53) -> rejected"
+      },
+      {
+        "des": "2016 TS97",
+        "yr": 2018,
+        "reason": "No multi-frame DECam detection above 3.5 sigma -> rejected"
+      },
+      {
+        "des": "2015 TJ367",
+        "yr": 2020,
+        "reason": "Single-frame outlier / low LO1 (LO1=1.36) -> rejected"
+      },
+      {
+        "des": "2018 VM35",
+        "yr": 0,
+        "reason": "Zero archival non-MPC DECam coverage along ephemeris -> no lock"
+      },
+      {
+        "des": "2014 FL72",
+        "yr": 2019,
+        "reason": "Sub-3.6-sigma (S/N=3.55, LO1=2.79) with shifted null S/N=6.01 -> rejected"
+      }
+    ]
+  },
+  "gate_v0_zenodo_deep_audit_summary": {
+    "zenodo_csv_dumps_checked": [
+      "zenodo.25157200 (30,267 data rows + 1 header = 30,268 lines; 0 matches on our targets)",
+      "zenodo.25129038 (bodies.csv; 0 matches)",
+      "zenodo.25183887 (146 Rubin/Fink TNOs; 0 matches)",
+      "zenodo.25112447 (prior archival inventory mentioning 2023 PW4 without DECam measurements; explicitly cited in gate_v0_receipt.json)",
+      "zenodo.25108796 (known MPC orbits compilation including 2015 UH87 and 2016 TP120 without new 2023/2024 DECam astrometry; explicitly cited in gate_v0_receipt.json)"
+    ],
+    "zenodo_zip_internal_scan": "zenodo.25370843 (astronomy-discoveries-v2026.12.18.zip, 39 MB): 0 matching measurements for 2015 UH87, 2016 TP120, 2023 PW4, or COSMOS 2014 candidates",
+    "note": "Live refreshed SkyDex FTS5, GitHub main SHA, Zenodo API, Crossref, arXiv, sciscape.io, hence.pub, first-light.news, and Horizons 2027 receipts are archived in inputs/gate_v0_receipt.json."
+  }
+}

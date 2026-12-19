@@ -1,0 +1,2254 @@
+{
+  "w84_decam": [
+    {
+      "row_id": "W84-UH87-2024-08-10",
+      "provID": "2015 UH87",
+      "stn": "W84",
+      "obsTime": "2024-08-10T02:27:21.57Z",
+      "solar_alt_deg": -54.81,
+      "n_exposures": 1,
+      "span_hr": 0.0,
+      "exposures": [
+        {
+          "file": "f0f3ec3a6646_h40.fits",
+          "sha256": "f89110be2f62780a177b37952fa3728c0e3eaae293069dad76ecf6795482f397",
+          "expnum": 1317786,
+          "mjd_mid": 60532.1023331,
+          "flt": "r",
+          "solar_alt_deg": -54.805,
+          "gaia_tie": {
+            "n_stars": 214,
+            "med_dra_as": -0.0156,
+            "med_ddec_as": 0.06,
+            "rms_dra_as": 0.0162,
+            "rms_ddec_as": 0.0163,
+            "applied": true
+          }
+        }
+      ]
+    },
+    {
+      "row_id": "W84-UH87-2024-08-28",
+      "provID": "2015 UH87",
+      "stn": "W84",
+      "obsTime": "2024-08-28T02:56:09.02Z",
+      "solar_alt_deg": -57.74,
+      "n_exposures": 1,
+      "span_hr": 0.0,
+      "exposures": [
+        {
+          "file": "5adb29e70bc5_h45.fits",
+          "sha256": "fe5ab31158cfb1b96ef656a4f6f6f242d920d5c72ae3f58bd3b77f4318c335c5",
+          "expnum": 1322355,
+          "mjd_mid": 60550.1223267,
+          "flt": "r",
+          "solar_alt_deg": -57.737,
+          "gaia_tie": {
+            "n_stars": 160,
+            "med_dra_as": -0.0169,
+            "med_ddec_as": 0.0639,
+            "rms_dra_as": 0.0186,
+            "rms_ddec_as": 0.0185,
+            "applied": true
+          }
+        }
+      ]
+    },
+    {
+      "row_id": "W84-UH87-2024-09-03",
+      "provID": "2015 UH87",
+      "stn": "W84",
+      "obsTime": "2024-09-03T01:48:00.27Z",
+      "solar_alt_deg": -43.59,
+      "n_exposures": 2,
+      "span_hr": 1.295,
+      "exposures": [
+        {
+          "file": "9ef79cbcdf95_h45.fits",
+          "sha256": "46ae73923b92f1a21e334912634ed210c541e0a095ac1b039fb765f867dc2cac",
+          "expnum": 1324020,
+          "mjd_mid": 60556.0480321,
+          "flt": "r",
+          "solar_alt_deg": -35.552,
+          "gaia_tie": {
+            "n_stars": 162,
+            "med_dra_as": -0.019,
+            "med_ddec_as": 0.0558,
+            "rms_dra_as": 0.0187,
+            "rms_ddec_as": 0.021,
+            "applied": true
+          }
+        },
+        {
+          "file": "df00cd16e0a2_h45.fits",
+          "sha256": "62e03fbcb46d7a894bc4dba2371fb54c57d6db843d1c2cf45a8bbcba3f05e9d4",
+          "expnum": 1324042,
+          "mjd_mid": 60556.1019743,
+          "flt": "r",
+          "solar_alt_deg": -51.232,
+          "gaia_tie": {
+            "n_stars": 167,
+            "med_dra_as": -0.0261,
+            "med_ddec_as": 0.0646,
+            "rms_dra_as": 0.0232,
+            "rms_ddec_as": 0.026,
+            "applied": true
+          }
+        }
+      ]
+    },
+    {
+      "row_id": "W84-UH87-2024-09-09",
+      "provID": "2015 UH87",
+      "stn": "W84",
+      "obsTime": "2024-09-09T01:23:40.16Z",
+      "solar_alt_deg": -37.76,
+      "n_exposures": 2,
+      "span_hr": 1.298,
+      "exposures": [
+        {
+          "file": "5a5ba0818fcb_h45.fits",
+          "sha256": "951747d19c607961d771255f84810497a8de2ac11ade05f64d21657853a491ea",
+          "expnum": 1326040,
+          "mjd_mid": 60562.0310595,
+          "flt": "r",
+          "solar_alt_deg": -29.644,
+          "gaia_tie": {
+            "n_stars": 148,
+            "med_dra_as": -0.0175,
+            "med_ddec_as": 0.0685,
+            "rms_dra_as": 0.0151,
+            "rms_ddec_as": 0.0124,
+            "applied": true
+          }
+        },
+        {
+          "file": "23ac4f5595b7_h45.fits",
+          "sha256": "cd11541f63039d89ef4aef0a03d27e56bb5179eac9d314f9e10b3a4d8803ed91",
+          "expnum": 1326062,
+          "mjd_mid": 60562.085148,
+          "flt": "r",
+          "solar_alt_deg": -45.554,
+          "gaia_tie": {
+            "n_stars": 148,
+            "med_dra_as": -0.0243,
+            "med_ddec_as": 0.066,
+            "rms_dra_as": 0.0134,
+            "rms_ddec_as": 0.0128,
+            "applied": true
+          }
+        }
+      ]
+    },
+    {
+      "row_id": "W84-UH87-2024-09-21",
+      "provID": "2015 UH87",
+      "stn": "W84",
+      "obsTime": "2024-09-21T02:39:38.43Z",
+      "solar_alt_deg": -49.76,
+      "n_exposures": 1,
+      "span_hr": 0.0,
+      "exposures": [
+        {
+          "file": "03e780679440_h45.fits",
+          "sha256": "bd7c0c4d753d69d26c5d7468f3747140491320b11f4d43fc995e218997f5068a",
+          "expnum": 1328541,
+          "mjd_mid": 60574.1108615,
+          "flt": "r",
+          "solar_alt_deg": -49.755,
+          "gaia_tie": {
+            "n_stars": 149,
+            "med_dra_as": -0.0239,
+            "med_ddec_as": 0.0698,
+            "rms_dra_as": 0.0166,
+            "rms_ddec_as": 0.0152,
+            "applied": true
+          }
+        }
+      ]
+    },
+    {
+      "row_id": "W84-UH87-2024-09-27",
+      "provID": "2015 UH87",
+      "stn": "W84",
+      "obsTime": "2024-09-27T00:47:23.48Z",
+      "solar_alt_deg": -27.66,
+      "n_exposures": 1,
+      "span_hr": 0.0,
+      "exposures": [
+        {
+          "file": "53870186b15b_h44.fits",
+          "sha256": "7c741aeee3d988eb43f6868ab153be76496ab44847e6881389264c1fa592ec41",
+          "expnum": 1330263,
+          "mjd_mid": 60580.0329107,
+          "flt": "r",
+          "solar_alt_deg": -27.66,
+          "gaia_tie": {
+            "n_stars": 212,
+            "med_dra_as": -0.0283,
+            "med_ddec_as": 0.0601,
+            "rms_dra_as": 0.014,
+            "rms_ddec_as": 0.0154,
+            "applied": true
+          }
+        }
+      ]
+    },
+    {
+      "row_id": "W84-UH87-2024-09-30",
+      "provID": "2015 UH87",
+      "stn": "W84",
+      "obsTime": "2024-09-30T01:14:51.10Z",
+      "solar_alt_deg": -32.61,
+      "n_exposures": 1,
+      "span_hr": 0.0,
+      "exposures": [
+        {
+          "file": "5f74cc66fc7e_h44.fits",
+          "sha256": "b7e3c1ca2a639091e8b6c63d527fb7ccb6f8844ae637492019dae83f21767fb9",
+          "expnum": 1331059,
+          "mjd_mid": 60583.0519804,
+          "flt": "r",
+          "solar_alt_deg": -32.613,
+          "gaia_tie": {
+            "n_stars": 218,
+            "med_dra_as": -0.0302,
+            "med_ddec_as": 0.062,
+            "rms_dra_as": 0.0182,
+            "rms_ddec_as": 0.0157,
+            "applied": true
+          }
+        }
+      ]
+    },
+    {
+      "row_id": "W84-UH87-2024-10-03",
+      "provID": "2015 UH87",
+      "stn": "W84",
+      "obsTime": "2024-10-03T01:31:36.88Z",
+      "solar_alt_deg": -35.23,
+      "n_exposures": 2,
+      "span_hr": 1.292,
+      "exposures": [
+        {
+          "file": "aeb08a5f39aa_h44.fits",
+          "sha256": "0e2d69b2557e6cb2923cb945121fb69c6411806cda3e135dff85d345d3cac0a3",
+          "expnum": 1331824,
+          "mjd_mid": 60586.036713,
+          "flt": "r",
+          "solar_alt_deg": -27.769,
+          "gaia_tie": {
+            "n_stars": 208,
+            "med_dra_as": -0.0296,
+            "med_ddec_as": 0.0728,
+            "rms_dra_as": 0.013,
+            "rms_ddec_as": 0.0127,
+            "applied": true
+          }
+        },
+        {
+          "file": "564da444c439_h44.fits",
+          "sha256": "4382c0a0083a891e0c178ddc506cd0baad6777e704e2fedfb1c3faa4ee0e8460",
+          "expnum": 1331846,
+          "mjd_mid": 60586.0905297,
+          "flt": "r",
+          "solar_alt_deg": -42.099,
+          "gaia_tie": {
+            "n_stars": 213,
+            "med_dra_as": -0.033,
+            "med_ddec_as": 0.0759,
+            "rms_dra_as": 0.0163,
+            "rms_ddec_as": 0.0157,
+            "applied": true
+          }
+        }
+      ]
+    },
+    {
+      "row_id": "W84-UH87-2024-11-26",
+      "provID": "2015 UH87",
+      "stn": "W84",
+      "obsTime": "2024-11-26T01:49:06.43Z",
+      "solar_alt_deg": -26.04,
+      "n_exposures": 2,
+      "span_hr": 0.235,
+      "exposures": [
+        {
+          "file": "93b24eb98b9f_h6.fits",
+          "sha256": "ce08e32daa6490cb7df7e5d51bb683aa8b36f1519d05ad6fb7ca5483670b0522",
+          "expnum": 1342977,
+          "mjd_mid": 60640.0708788,
+          "flt": "r",
+          "solar_alt_deg": -25.014,
+          "gaia_tie": {
+            "n_stars": 147,
+            "med_dra_as": -0.0305,
+            "med_ddec_as": 0.0755,
+            "rms_dra_as": 0.0199,
+            "rms_ddec_as": 0.0183,
+            "applied": true
+          }
+        },
+        {
+          "file": "c809c9f5b4f9_h44.fits",
+          "sha256": "6f661ed8ceb65ef685200ab2e09b1e2601a7e7e7c155a294f2ec13222ef6531b",
+          "expnum": 1342981,
+          "mjd_mid": 60640.080659,
+          "flt": "r",
+          "solar_alt_deg": -27.045,
+          "gaia_tie": {
+            "n_stars": 219,
+            "med_dra_as": -0.0288,
+            "med_ddec_as": 0.0718,
+            "rms_dra_as": 0.0228,
+            "rms_ddec_as": 0.0179,
+            "applied": true
+          }
+        }
+      ]
+    },
+    {
+      "row_id": "W84-TP120-2023rzi",
+      "provID": "2016 TP120",
+      "stn": "W84",
+      "obsTime": "2023-01-18T03:09:47.77Z",
+      "solar_alt_deg": -33.52,
+      "n_exposures": 20,
+      "span_days": 36.007,
+      "reference_expnum": 1165171,
+      "normal_point_epoch_note": "Evaluated on MPC-only track at contributing night exposure nearest unweighted mean (0.98d before mean); rmsRA/rmsDec includes 36-day velocity-profile dispersion.",
+      "exposures": [
+        {
+          "file": "42a025c3f705_h6.fits",
+          "sha256": "1aad5c7c0fa44a39eb5b000343450d4148f9b42c43c39e24d0bd48a08592853d",
+          "expnum": 1161499,
+          "mjd_mid": 59947.1031332,
+          "flt": "r",
+          "solar_alt_deg": -27.511,
+          "gaia_tie": {
+            "n_stars": 90,
+            "med_dra_as": -0.0546,
+            "med_ddec_as": 0.0222,
+            "rms_dra_as": 0.017,
+            "rms_ddec_as": 0.0164,
+            "applied": true
+          }
+        },
+        {
+          "file": "68f3e9d38fbe_h6.fits",
+          "sha256": "820b351a43a6b3a943ff507c73203e7bb1ff908b39f735767e16829191792557",
+          "expnum": 1161500,
+          "mjd_mid": 59947.1045067,
+          "flt": "z",
+          "solar_alt_deg": -27.76,
+          "gaia_tie": {
+            "n_stars": 81,
+            "med_dra_as": -0.0568,
+            "med_ddec_as": 0.0381,
+            "rms_dra_as": 0.0094,
+            "rms_ddec_as": 0.0151,
+            "applied": true
+          }
+        },
+        {
+          "file": "769e9f2d82b9_h6.fits",
+          "sha256": "0eb7eca6f5920472f6e64a575ff576a692c3959b48c1b2f47eda0d78ad534718",
+          "expnum": 1161933,
+          "mjd_mid": 59948.1334055,
+          "flt": "i",
+          "solar_alt_deg": -32.396,
+          "gaia_tie": {
+            "n_stars": 88,
+            "med_dra_as": -0.1483,
+            "med_ddec_as": 0.0885,
+            "rms_dra_as": 0.014,
+            "rms_ddec_as": 0.022,
+            "applied": true
+          }
+        },
+        {
+          "file": "5b5d9798e0ce_h6.fits",
+          "sha256": "bd06101bb9edefd00b0326ea859e546547fafa6e9650ef311987b97d6e20d9d3",
+          "expnum": 1161934,
+          "mjd_mid": 59948.1348889,
+          "flt": "z",
+          "solar_alt_deg": -32.596,
+          "gaia_tie": {
+            "n_stars": 83,
+            "med_dra_as": -0.1643,
+            "med_ddec_as": 0.0981,
+            "rms_dra_as": 0.0107,
+            "rms_ddec_as": 0.0153,
+            "applied": true
+          }
+        },
+        {
+          "file": "ee018f5e82d0_h6.fits",
+          "sha256": "688fd208a9353ae85af98ec02c209a0f1c033de0f31ec4e51ca89af89f283437",
+          "expnum": 1162663,
+          "mjd_mid": 59950.1051752,
+          "flt": "r",
+          "solar_alt_deg": -27.971,
+          "gaia_tie": {
+            "n_stars": 94,
+            "med_dra_as": -0.1529,
+            "med_ddec_as": 0.0792,
+            "rms_dra_as": 0.0254,
+            "rms_ddec_as": 0.0228,
+            "applied": true
+          }
+        },
+        {
+          "file": "265456a5f27b_h6.fits",
+          "sha256": "9167876d8cf361b1c4bb649e4ec32bb25c0e5c1ae185d45d7e9af1519b2fa17f",
+          "expnum": 1162664,
+          "mjd_mid": 59950.1065398,
+          "flt": "z",
+          "solar_alt_deg": -28.218,
+          "gaia_tie": {
+            "n_stars": 86,
+            "med_dra_as": -0.1579,
+            "med_ddec_as": 0.0768,
+            "rms_dra_as": 0.0154,
+            "rms_ddec_as": 0.0174,
+            "applied": true
+          }
+        },
+        {
+          "file": "5fe1c3b0266b_h6.fits",
+          "sha256": "5dfd95b6b8d44183b0ce553531ec30f1cdc1eee5dfaf397e08841963bd30338d",
+          "expnum": 1163688,
+          "mjd_mid": 59953.16051,
+          "flt": "r",
+          "solar_alt_deg": -35.845,
+          "gaia_tie": {
+            "n_stars": 89,
+            "med_dra_as": -0.1571,
+            "med_ddec_as": 0.0729,
+            "rms_dra_as": 0.0154,
+            "rms_ddec_as": 0.0171,
+            "applied": true
+          }
+        },
+        {
+          "file": "c40e02cef7ad_h6.fits",
+          "sha256": "74711ef73cbb36bd5cd29826c8ad1ec0a0370eea289ef501016747517ec67abc",
+          "expnum": 1163689,
+          "mjd_mid": 59953.1618929,
+          "flt": "z",
+          "solar_alt_deg": -35.966,
+          "gaia_tie": {
+            "n_stars": 78,
+            "med_dra_as": -0.1519,
+            "med_ddec_as": 0.0897,
+            "rms_dra_as": 0.0158,
+            "rms_ddec_as": 0.012,
+            "applied": true
+          }
+        },
+        {
+          "file": "d72b41e2b347_h6.fits",
+          "sha256": "37fe9833f369008f62deca282edc22a8f424c9c37882a1e18a8a45a5ffb16627",
+          "expnum": 1165170,
+          "mjd_mid": 59962.1304234,
+          "flt": "r",
+          "solar_alt_deg": -33.31,
+          "gaia_tie": {
+            "n_stars": 97,
+            "med_dra_as": -0.146,
+            "med_ddec_as": 0.0533,
+            "rms_dra_as": 0.0259,
+            "rms_ddec_as": 0.0243,
+            "applied": true
+          }
+        },
+        {
+          "file": "4ca8d0057f0e_h6.fits",
+          "sha256": "4b73fbecb2cc28f3a4cdf49bd35ae36a04c2e685ca97fb1cf32a49551ccb09e5",
+          "expnum": 1165171,
+          "mjd_mid": 59962.131803,
+          "flt": "z",
+          "solar_alt_deg": -33.52,
+          "gaia_tie": {
+            "n_stars": 93,
+            "med_dra_as": -0.1531,
+            "med_ddec_as": 0.0708,
+            "rms_dra_as": 0.0238,
+            "rms_ddec_as": 0.0191,
+            "applied": true
+          }
+        },
+        {
+          "file": "512d0cc84f23_h6.fits",
+          "sha256": "aee70e14134bcca871117705e0995f8d18e4fbfa3e2884c69a99d5f3ecf0e970",
+          "expnum": 1165880,
+          "mjd_mid": 59965.1023177,
+          "flt": "r",
+          "solar_alt_deg": -28.766,
+          "gaia_tie": {
+            "n_stars": 94,
+            "med_dra_as": -0.1425,
+            "med_ddec_as": 0.0683,
+            "rms_dra_as": 0.0221,
+            "rms_ddec_as": 0.019,
+            "applied": true
+          }
+        },
+        {
+          "file": "c67eea6b9775_h6.fits",
+          "sha256": "e2ca9dc44b3b341a8f38e472705acf70e018b4070ed84dddfa1becf61b0167d8",
+          "expnum": 1165881,
+          "mjd_mid": 59965.1036955,
+          "flt": "z",
+          "solar_alt_deg": -29.038,
+          "gaia_tie": {
+            "n_stars": 82,
+            "med_dra_as": -0.1577,
+            "med_ddec_as": 0.0779,
+            "rms_dra_as": 0.017,
+            "rms_ddec_as": 0.0131,
+            "applied": true
+          }
+        },
+        {
+          "file": "74c6f641835f_h2.fits",
+          "sha256": "55b176dcf544d11cb001390a6ba410f42ccd54396b7dacc467e517ae96211dbc",
+          "expnum": 1167391,
+          "mjd_mid": 59971.0743462,
+          "flt": "r",
+          "solar_alt_deg": -23.547,
+          "gaia_tie": {
+            "n_stars": 59,
+            "med_dra_as": -0.1113,
+            "med_ddec_as": 0.1117,
+            "rms_dra_as": 0.0134,
+            "rms_ddec_as": 0.0195,
+            "applied": true
+          }
+        },
+        {
+          "file": "acb466f1d0e2_h2.fits",
+          "sha256": "e94a4ca8fedfe4c3b1f88d33ddb799f2df9cb75e64b76558de5dca1ce6cdd4c3",
+          "expnum": 1167392,
+          "mjd_mid": 59971.0757098,
+          "flt": "z",
+          "solar_alt_deg": -23.867,
+          "gaia_tie": {
+            "n_stars": 57,
+            "med_dra_as": -0.1036,
+            "med_ddec_as": 0.1202,
+            "rms_dra_as": 0.0136,
+            "rms_ddec_as": 0.0175,
+            "applied": true
+          }
+        },
+        {
+          "file": "6a197c7e2875_h2.fits",
+          "sha256": "b184d33dc813b20437567f946655b83129b7178fcb841c2b52fd960c5c4dd9aa",
+          "expnum": 1168426,
+          "mjd_mid": 59974.0838058,
+          "flt": "r",
+          "solar_alt_deg": -26.224,
+          "gaia_tie": {
+            "n_stars": 66,
+            "med_dra_as": -0.1081,
+            "med_ddec_as": 0.091,
+            "rms_dra_as": 0.0279,
+            "rms_ddec_as": 0.0229,
+            "applied": true
+          }
+        },
+        {
+          "file": "608023e95c9c_h2.fits",
+          "sha256": "ab2023a8b635b296daa830ce01406bd1f70795f20660f0b91b9ea65eadaad814",
+          "expnum": 1168427,
+          "mjd_mid": 59974.0851849,
+          "flt": "z",
+          "solar_alt_deg": -26.537,
+          "gaia_tie": {
+            "n_stars": 61,
+            "med_dra_as": -0.1155,
+            "med_ddec_as": 0.12,
+            "rms_dra_as": 0.0196,
+            "rms_ddec_as": 0.0216,
+            "applied": true
+          }
+        },
+        {
+          "file": "7df828a3971f_h2.fits",
+          "sha256": "de53f0a5a16dc6c15247e8a9954ae930135694d665a89df8ee0c8b941e83c2ee",
+          "expnum": 1169805,
+          "mjd_mid": 59977.1032914,
+          "flt": "r",
+          "solar_alt_deg": -31.053,
+          "gaia_tie": {
+            "n_stars": 68,
+            "med_dra_as": -0.1,
+            "med_ddec_as": 0.109,
+            "rms_dra_as": 0.0368,
+            "rms_ddec_as": 0.0265,
+            "applied": true
+          }
+        },
+        {
+          "file": "00daa5c90db2_h2.fits",
+          "sha256": "de2b61fd7990013e8494c1087b569b761a5f509b5c4da3a1cc32488c1a259c68",
+          "expnum": 1169806,
+          "mjd_mid": 59977.1046555,
+          "flt": "z",
+          "solar_alt_deg": -31.335,
+          "gaia_tie": {
+            "n_stars": 59,
+            "med_dra_as": -0.1204,
+            "med_ddec_as": 0.1103,
+            "rms_dra_as": 0.021,
+            "rms_ddec_as": 0.0201,
+            "applied": true
+          }
+        },
+        {
+          "file": "f61e93c6f333_h2.fits",
+          "sha256": "3f1a6185f86ec87ae7cab479a8855456545582eaf69515e75cb249cf508bc988",
+          "expnum": 1172587,
+          "mjd_mid": 59983.1091631,
+          "flt": "r",
+          "solar_alt_deg": -33.635,
+          "gaia_tie": {
+            "n_stars": 65,
+            "med_dra_as": -0.1141,
+            "med_ddec_as": 0.0982,
+            "rms_dra_as": 0.0372,
+            "rms_ddec_as": 0.0289,
+            "applied": true
+          }
+        },
+        {
+          "file": "368d4b884e91_h2.fits",
+          "sha256": "d3f31deb903896e6616b070419c7d09ecaffc57c7744293530fa82aa6baf5803",
+          "expnum": 1172588,
+          "mjd_mid": 59983.110543,
+          "flt": "z",
+          "solar_alt_deg": -33.918,
+          "gaia_tie": {
+            "n_stars": 60,
+            "med_dra_as": -0.141,
+            "med_ddec_as": 0.1025,
+            "rms_dra_as": 0.022,
+            "rms_ddec_as": 0.0232,
+            "applied": true
+          }
+        }
+      ]
+    },
+    {
+      "row_id": "W84-PW4-20220705-36f",
+      "provID": "2023 PW4",
+      "stn": "W84",
+      "obsTime": "2022-07-05T08:52:34.53Z",
+      "solar_alt_deg": -35.09,
+      "per_exposure_solar_alt_range_deg": [
+        -59.227,
+        -14.293
+      ],
+      "n_exposures": 36,
+      "n_astronomical_twilight_gt_neg18": 5,
+      "span_hr": 3.515,
+      "exposures": [
+        {
+          "file": "393a7f37f576_h48.fits",
+          "sha256": "4cf22fe5ee7038c1bb46ea284c041379d5c130cb1bc208de0919e7d43586f5a1",
+          "expnum": 1112935,
+          "mjd_mid": 59765.2920764,
+          "flt": "z",
+          "solar_alt_deg": -59.227,
+          "gaia_tie": {
+            "n_stars": 160,
+            "med_dra_as": 0.0091,
+            "med_ddec_as": 0.0444,
+            "rms_dra_as": 0.022,
+            "rms_ddec_as": 0.0169,
+            "applied": true
+          }
+        },
+        {
+          "file": "e78c4b96c94e_h48.fits",
+          "sha256": "d4bad798c4709f8ce65849143910a6880ea402669bc76d73cef3614a05b65e37",
+          "expnum": 1112936,
+          "mjd_mid": 59765.2942099,
+          "flt": "z",
+          "solar_alt_deg": -58.566,
+          "gaia_tie": {
+            "n_stars": 152,
+            "med_dra_as": 0.0234,
+            "med_ddec_as": 0.0491,
+            "rms_dra_as": 0.02,
+            "rms_ddec_as": 0.0183,
+            "applied": true
+          }
+        },
+        {
+          "file": "add9eee904b3_h48.fits",
+          "sha256": "921db34a39e4aabc53f8d1a9fbc9d888d19e26cde4aa8723920b20c44cbd2aaf",
+          "expnum": 1112939,
+          "mjd_mid": 59765.3005724,
+          "flt": "z",
+          "solar_alt_deg": -56.592,
+          "gaia_tie": {
+            "n_stars": 161,
+            "med_dra_as": 0.0093,
+            "med_ddec_as": 0.0427,
+            "rms_dra_as": 0.0178,
+            "rms_ddec_as": 0.018,
+            "applied": true
+          }
+        },
+        {
+          "file": "9c6c64b700bb_h48.fits",
+          "sha256": "0c0062c9d825aef6a3d4bfbdc092c8bf676e7ed7d9a2da407eb9993c4839f1a6",
+          "expnum": 1112940,
+          "mjd_mid": 59765.3027022,
+          "flt": "z",
+          "solar_alt_deg": -55.931,
+          "gaia_tie": {
+            "n_stars": 156,
+            "med_dra_as": 0.0165,
+            "med_ddec_as": 0.0532,
+            "rms_dra_as": 0.0169,
+            "rms_ddec_as": 0.0156,
+            "applied": true
+          }
+        },
+        {
+          "file": "5fddc67ab70f_h48.fits",
+          "sha256": "a27c53976ef1ed5a3ea6a604a71ab2f2e94cc10765f18a6f423d1f2103a18456",
+          "expnum": 1112941,
+          "mjd_mid": 59765.3048252,
+          "flt": "z",
+          "solar_alt_deg": -55.271,
+          "gaia_tie": {
+            "n_stars": 157,
+            "med_dra_as": 0.015,
+            "med_ddec_as": 0.0455,
+            "rms_dra_as": 0.0161,
+            "rms_ddec_as": 0.0161,
+            "applied": true
+          }
+        },
+        {
+          "file": "13220680d737_h48.fits",
+          "sha256": "1fc01227a60bcfa581fe07912c16e8ad832143e7f8bc9351609c49c507c32026",
+          "expnum": 1112942,
+          "mjd_mid": 59765.3069463,
+          "flt": "z",
+          "solar_alt_deg": -54.612,
+          "gaia_tie": {
+            "n_stars": 162,
+            "med_dra_as": 0.0162,
+            "med_ddec_as": 0.0492,
+            "rms_dra_as": 0.0158,
+            "rms_ddec_as": 0.0168,
+            "applied": true
+          }
+        },
+        {
+          "file": "84f98cbc9a2d_h48.fits",
+          "sha256": "4081418552c3d6bdf21916ee933f74a09f70f671c3dd5481a4ba67e83ac301d6",
+          "expnum": 1112943,
+          "mjd_mid": 59765.3090639,
+          "flt": "z",
+          "solar_alt_deg": -53.953,
+          "gaia_tie": {
+            "n_stars": 142,
+            "med_dra_as": 0.017,
+            "med_ddec_as": 0.0517,
+            "rms_dra_as": 0.0179,
+            "rms_ddec_as": 0.0189,
+            "applied": true
+          }
+        },
+        {
+          "file": "84d360be71ae_h48.fits",
+          "sha256": "81e88162f28669373ef68713c6d416c2e3919baacb6685d979160b8f8ad9dcc9",
+          "expnum": 1112944,
+          "mjd_mid": 59765.311182,
+          "flt": "z",
+          "solar_alt_deg": -53.294,
+          "gaia_tie": {
+            "n_stars": 167,
+            "med_dra_as": -0.0001,
+            "med_ddec_as": 0.0363,
+            "rms_dra_as": 0.0205,
+            "rms_ddec_as": 0.0201,
+            "applied": true
+          }
+        },
+        {
+          "file": "2cd188e4b710_h48.fits",
+          "sha256": "9e3267408876b5b32c900a387226dfe1a3cbb1c62600417dc626af9027331bb0",
+          "expnum": 1112945,
+          "mjd_mid": 59765.3133432,
+          "flt": "z",
+          "solar_alt_deg": -52.622,
+          "gaia_tie": {
+            "n_stars": 142,
+            "med_dra_as": 0.006,
+            "med_ddec_as": 0.0459,
+            "rms_dra_as": 0.0216,
+            "rms_ddec_as": 0.0157,
+            "applied": true
+          }
+        },
+        {
+          "file": "18353ad86010_h48.fits",
+          "sha256": "9e31d0e7b8134497f1f43bb2706e3b912a82eb1760e62e39d64abe4ba793bf39",
+          "expnum": 1112948,
+          "mjd_mid": 59765.3213048,
+          "flt": "z",
+          "solar_alt_deg": -50.144,
+          "gaia_tie": {
+            "n_stars": 111,
+            "med_dra_as": 0.0225,
+            "med_ddec_as": 0.0492,
+            "rms_dra_as": 0.0131,
+            "rms_ddec_as": 0.0141,
+            "applied": true
+          }
+        },
+        {
+          "file": "14e91fea2acc_h48.fits",
+          "sha256": "351ba4ed87a83fa1ce56245348a047885551b69da8001e1e10a2d979afb43791",
+          "expnum": 1112949,
+          "mjd_mid": 59765.3234172,
+          "flt": "z",
+          "solar_alt_deg": -49.487,
+          "gaia_tie": {
+            "n_stars": 119,
+            "med_dra_as": 0.0133,
+            "med_ddec_as": 0.039,
+            "rms_dra_as": 0.0124,
+            "rms_ddec_as": 0.0127,
+            "applied": true
+          }
+        },
+        {
+          "file": "a35af1f650e5_h48.fits",
+          "sha256": "ec3b7b74dabc9a549aa8c2d3ebcf1f6678ef659b6bb2c5dde1d911d6a1732a15",
+          "expnum": 1112981,
+          "mjd_mid": 59765.4095746,
+          "flt": "z",
+          "solar_alt_deg": -22.955,
+          "gaia_tie": {
+            "n_stars": 156,
+            "med_dra_as": 0.0149,
+            "med_ddec_as": 0.0424,
+            "rms_dra_as": 0.0137,
+            "rms_ddec_as": 0.0147,
+            "applied": true
+          }
+        },
+        {
+          "file": "42000932f8ce_h48.fits",
+          "sha256": "566ec795639d5c18e1f73b9402335ba2f0a730e5b7c76778c54098d254033e37",
+          "expnum": 1112946,
+          "mjd_mid": 59765.316542,
+          "flt": "r",
+          "solar_alt_deg": -51.626,
+          "gaia_tie": {
+            "n_stars": 163,
+            "med_dra_as": 0.0041,
+            "med_ddec_as": 0.0317,
+            "rms_dra_as": 0.0235,
+            "rms_ddec_as": 0.025,
+            "applied": true
+          }
+        },
+        {
+          "file": "c7b9a6c05569_h48.fits",
+          "sha256": "c97195efa0727ac0a8dd06ddb3c8765f5a269778cd748672721423830efc7236",
+          "expnum": 1112947,
+          "mjd_mid": 59765.3190184,
+          "flt": "r",
+          "solar_alt_deg": -50.856,
+          "gaia_tie": {
+            "n_stars": 159,
+            "med_dra_as": 0.0083,
+            "med_ddec_as": 0.0402,
+            "rms_dra_as": 0.0197,
+            "rms_ddec_as": 0.02,
+            "applied": true
+          }
+        },
+        {
+          "file": "4cc919a449f7_h48.fits",
+          "sha256": "fd628d2b0b3c4642acbcf30134beb105659a8983db043d8f098fff247a0c1178",
+          "expnum": 1112964,
+          "mjd_mid": 59765.3661818,
+          "flt": "r",
+          "solar_alt_deg": -36.219,
+          "gaia_tie": {
+            "n_stars": 154,
+            "med_dra_as": 0.0108,
+            "med_ddec_as": 0.0414,
+            "rms_dra_as": 0.0124,
+            "rms_ddec_as": 0.0133,
+            "applied": true
+          }
+        },
+        {
+          "file": "0fa9fd61b286_h48.fits",
+          "sha256": "5f43c20c4d548953a8cf351b6c59e041183c4d31335885a2fc206e18514762dc",
+          "expnum": 1112965,
+          "mjd_mid": 59765.3686653,
+          "flt": "r",
+          "solar_alt_deg": -35.453,
+          "gaia_tie": {
+            "n_stars": 145,
+            "med_dra_as": 0.0054,
+            "med_ddec_as": 0.0372,
+            "rms_dra_as": 0.0125,
+            "rms_ddec_as": 0.0143,
+            "applied": true
+          }
+        },
+        {
+          "file": "14b766d0f52a_h48.fits",
+          "sha256": "de653424fb35ae24f0933b6f69a1b034f3b61c9dca6bed708962f1e343b9cc83",
+          "expnum": 1112968,
+          "mjd_mid": 59765.3760771,
+          "flt": "r",
+          "solar_alt_deg": -33.171,
+          "gaia_tie": {
+            "n_stars": 150,
+            "med_dra_as": 0.0057,
+            "med_ddec_as": 0.0452,
+            "rms_dra_as": 0.013,
+            "rms_ddec_as": 0.016,
+            "applied": true
+          }
+        },
+        {
+          "file": "b9a287961fca_h48.fits",
+          "sha256": "8de5761fa63f98b19b58a9190b3e06d4f443461e2b07a6608a21611be9470ebc",
+          "expnum": 1112969,
+          "mjd_mid": 59765.3785421,
+          "flt": "r",
+          "solar_alt_deg": -32.413,
+          "gaia_tie": {
+            "n_stars": 158,
+            "med_dra_as": 0.01,
+            "med_ddec_as": 0.038,
+            "rms_dra_as": 0.012,
+            "rms_ddec_as": 0.0137,
+            "applied": true
+          }
+        },
+        {
+          "file": "33db50a5f274_h48.fits",
+          "sha256": "d86d2c7ba8ba6e2bbd67b8d4d7c95559eb88e1149cc243798558a77125513dcb",
+          "expnum": 1112970,
+          "mjd_mid": 59765.3810122,
+          "flt": "r",
+          "solar_alt_deg": -31.655,
+          "gaia_tie": {
+            "n_stars": 153,
+            "med_dra_as": 0.0081,
+            "med_ddec_as": 0.0395,
+            "rms_dra_as": 0.0114,
+            "rms_ddec_as": 0.0163,
+            "applied": true
+          }
+        },
+        {
+          "file": "4ebc516cc980_h48.fits",
+          "sha256": "5308b068ac2c60efba71ea5752332d32e8c7774ef2d810224728ec4c446a6da6",
+          "expnum": 1112971,
+          "mjd_mid": 59765.3834961,
+          "flt": "r",
+          "solar_alt_deg": -30.894,
+          "gaia_tie": {
+            "n_stars": 134,
+            "med_dra_as": 0.012,
+            "med_ddec_as": 0.0418,
+            "rms_dra_as": 0.0135,
+            "rms_ddec_as": 0.0156,
+            "applied": true
+          }
+        },
+        {
+          "file": "c12183e8a769_h48.fits",
+          "sha256": "1d4a3fea549f06ada5a0b1e4d660bad0acebe1d36036b7836d916389029e83c2",
+          "expnum": 1112972,
+          "mjd_mid": 59765.3859761,
+          "flt": "r",
+          "solar_alt_deg": -30.134,
+          "gaia_tie": {
+            "n_stars": 139,
+            "med_dra_as": 0.0098,
+            "med_ddec_as": 0.0392,
+            "rms_dra_as": 0.0113,
+            "rms_ddec_as": 0.0153,
+            "applied": true
+          }
+        },
+        {
+          "file": "087d58bad7ca_h48.fits",
+          "sha256": "188e45aebab8a8d77737031822d0c87b96ca3a232d3cac45769fdfa7189d218d",
+          "expnum": 1112973,
+          "mjd_mid": 59765.3884514,
+          "flt": "r",
+          "solar_alt_deg": -29.377,
+          "gaia_tie": {
+            "n_stars": 116,
+            "med_dra_as": 0.0128,
+            "med_ddec_as": 0.0404,
+            "rms_dra_as": 0.0149,
+            "rms_ddec_as": 0.0163,
+            "applied": true
+          }
+        },
+        {
+          "file": "ffdb6c1026b7_h48.fits",
+          "sha256": "ff17e5d67a5f9506a01ded1c3d03f30e6cc6dfd08f18599f97919bbf05194a50",
+          "expnum": 1112974,
+          "mjd_mid": 59765.3909192,
+          "flt": "r",
+          "solar_alt_deg": -28.623,
+          "gaia_tie": {
+            "n_stars": 125,
+            "med_dra_as": 0.0149,
+            "med_ddec_as": 0.0451,
+            "rms_dra_as": 0.014,
+            "rms_ddec_as": 0.0166,
+            "applied": true
+          }
+        },
+        {
+          "file": "379cbfa62fbc_h48.fits",
+          "sha256": "ec811959cffc425c73a02645594ab0422bf23dcb5a3c03e8ada384d55626689d",
+          "expnum": 1112978,
+          "mjd_mid": 59765.4008877,
+          "flt": "r",
+          "solar_alt_deg": -25.587,
+          "gaia_tie": {
+            "n_stars": 149,
+            "med_dra_as": 0.0137,
+            "med_ddec_as": 0.0415,
+            "rms_dra_as": 0.0143,
+            "rms_ddec_as": 0.0167,
+            "applied": true
+          }
+        },
+        {
+          "file": "cc1ad7427fe4_h48.fits",
+          "sha256": "85ead2e8a8264363bced37e9fe9c8060f535e816990b28799b5530e411e09b9e",
+          "expnum": 1112979,
+          "mjd_mid": 59765.4033647,
+          "flt": "r",
+          "solar_alt_deg": -24.835,
+          "gaia_tie": {
+            "n_stars": 158,
+            "med_dra_as": 0.0077,
+            "med_ddec_as": 0.0402,
+            "rms_dra_as": 0.016,
+            "rms_ddec_as": 0.0188,
+            "applied": true
+          }
+        },
+        {
+          "file": "82e889eb6cce_h48.fits",
+          "sha256": "35ada3eae964b85b25ab98138503c69382a8bb9372b775cb74d6b0696f7f982b",
+          "expnum": 1112980,
+          "mjd_mid": 59765.4058333,
+          "flt": "r",
+          "solar_alt_deg": -24.087,
+          "gaia_tie": {
+            "n_stars": 149,
+            "med_dra_as": 0.0108,
+            "med_ddec_as": 0.0434,
+            "rms_dra_as": 0.0158,
+            "rms_ddec_as": 0.0182,
+            "applied": true
+          }
+        },
+        {
+          "file": "99e26b3b1d2f_h48.fits",
+          "sha256": "2e114a1e9ab870af678db03ea436b04a8cde1022e00a25443c0f35be762f9e1b",
+          "expnum": 1112994,
+          "mjd_mid": 59765.43855,
+          "flt": "r",
+          "solar_alt_deg": -14.293,
+          "gaia_tie": {
+            "n_stars": 159,
+            "med_dra_as": 0.0162,
+            "med_ddec_as": 0.0441,
+            "rms_dra_as": 0.014,
+            "rms_ddec_as": 0.0146,
+            "applied": true
+          }
+        },
+        {
+          "file": "d8c826d82c33_h48.fits",
+          "sha256": "6a25497bc53e2bd13395333bb299db21f4ab81072b254628cc3c37ad2f384e13",
+          "expnum": 1112982,
+          "mjd_mid": 59765.4131612,
+          "flt": "i",
+          "solar_alt_deg": -21.873,
+          "gaia_tie": {
+            "n_stars": 156,
+            "med_dra_as": 0.001,
+            "med_ddec_as": 0.0337,
+            "rms_dra_as": 0.0135,
+            "rms_ddec_as": 0.0157,
+            "applied": true
+          }
+        },
+        {
+          "file": "74d6b314bc92_h48.fits",
+          "sha256": "4fa1d91fd039ae1f0e158c96f65e24a3aff582060d4f09c886c07758516856c4",
+          "expnum": 1112983,
+          "mjd_mid": 59765.4152337,
+          "flt": "i",
+          "solar_alt_deg": -21.249,
+          "gaia_tie": {
+            "n_stars": 154,
+            "med_dra_as": 0.0157,
+            "med_ddec_as": 0.0434,
+            "rms_dra_as": 0.0143,
+            "rms_ddec_as": 0.0169,
+            "applied": true
+          }
+        },
+        {
+          "file": "b3cc10a87cec_h48.fits",
+          "sha256": "fb22b2647c1967b743b1d5112db38a4f53219845bc5027792736d9b69325b373",
+          "expnum": 1112986,
+          "mjd_mid": 59765.4214185,
+          "flt": "i",
+          "solar_alt_deg": -19.391,
+          "gaia_tie": {
+            "n_stars": 153,
+            "med_dra_as": 0.0017,
+            "med_ddec_as": 0.033,
+            "rms_dra_as": 0.0158,
+            "rms_ddec_as": 0.0155,
+            "applied": true
+          }
+        },
+        {
+          "file": "1cb0cec8a451_h48.fits",
+          "sha256": "7f7231aa9247075b088a2ae3844b430c9aa5cfe0ae5502ac671cbd6580b35845",
+          "expnum": 1112987,
+          "mjd_mid": 59765.4234846,
+          "flt": "i",
+          "solar_alt_deg": -18.773,
+          "gaia_tie": {
+            "n_stars": 159,
+            "med_dra_as": 0.0177,
+            "med_ddec_as": 0.0465,
+            "rms_dra_as": 0.0139,
+            "rms_ddec_as": 0.0147,
+            "applied": true
+          }
+        },
+        {
+          "file": "215e40a3e44d_h48.fits",
+          "sha256": "2ef0a26c8e9705842768f37aa4173744a24c3f78b9ef2db5b7dbc97abf787fc6",
+          "expnum": 1112988,
+          "mjd_mid": 59765.4255425,
+          "flt": "i",
+          "solar_alt_deg": -18.158,
+          "gaia_tie": {
+            "n_stars": 156,
+            "med_dra_as": 0.0023,
+            "med_ddec_as": 0.0394,
+            "rms_dra_as": 0.0113,
+            "rms_ddec_as": 0.0125,
+            "applied": true
+          }
+        },
+        {
+          "file": "14dd78c85544_h48.fits",
+          "sha256": "df9253f3e8a14b883bad23e688ec137da1f58dbb9b2537238b3a2ee072905630",
+          "expnum": 1112989,
+          "mjd_mid": 59765.4275959,
+          "flt": "i",
+          "solar_alt_deg": -17.545,
+          "gaia_tie": {
+            "n_stars": 136,
+            "med_dra_as": 0.0045,
+            "med_ddec_as": 0.0357,
+            "rms_dra_as": 0.0138,
+            "rms_ddec_as": 0.0152,
+            "applied": true
+          }
+        },
+        {
+          "file": "a758ff132db7_h48.fits",
+          "sha256": "d67f7aa829ad3b483a95c360bb92466072ab852acb0ebe414190b3ef9cb4dda7",
+          "expnum": 1112990,
+          "mjd_mid": 59765.4296704,
+          "flt": "i",
+          "solar_alt_deg": -16.927,
+          "gaia_tie": {
+            "n_stars": 133,
+            "med_dra_as": 0.0093,
+            "med_ddec_as": 0.0471,
+            "rms_dra_as": 0.0137,
+            "rms_ddec_as": 0.0158,
+            "applied": true
+          }
+        },
+        {
+          "file": "69cbb521f2e6_h48.fits",
+          "sha256": "88b804e6e6f20b7b01b5e21fdc758819434b6c0defbb6918270be67f772be41d",
+          "expnum": 1112991,
+          "mjd_mid": 59765.4317427,
+          "flt": "i",
+          "solar_alt_deg": -16.31,
+          "gaia_tie": {
+            "n_stars": 117,
+            "med_dra_as": 0.0113,
+            "med_ddec_as": 0.0389,
+            "rms_dra_as": 0.0137,
+            "rms_ddec_as": 0.0159,
+            "applied": true
+          }
+        },
+        {
+          "file": "fda050a6edd8_h48.fits",
+          "sha256": "d1eb5a34916e5136a308413c45ff201c210d88333c8a0e45f23c38dd81809e50",
+          "expnum": 1112992,
+          "mjd_mid": 59765.4338036,
+          "flt": "i",
+          "solar_alt_deg": -15.698,
+          "gaia_tie": {
+            "n_stars": 126,
+            "med_dra_as": 0.0076,
+            "med_ddec_as": 0.0285,
+            "rms_dra_as": 0.0122,
+            "rms_ddec_as": 0.0152,
+            "applied": true
+          }
+        }
+      ]
+    }
+  ],
+  "t09_subaru": [
+    {
+      "row_id": "T09-COS1401-N1",
+      "trkSub": "COS1401",
+      "cand_id": "HSC-COS14-01",
+      "stn": "T09",
+      "patch": "3,5",
+      "night": 1,
+      "obsTime_midrange_utc": "2014-03-27T08:32:34.07Z",
+      "obsTime_valid_mean_utc": "2014-03-27T08:33:36.86Z",
+      "valid_mean_minus_midrange_sec": 62.8,
+      "epoch_convention": "Night UTC midrange at which moving shift-and-stack trajectory is evaluated; equal-weight nanmedian stack across usable visits; per-pixel contributing-visit counts and Stage-1 inverse-variance weights archived in pillar1_cosmos_stamps.npz.",
+      "solar_alt_deg": -54.17,
+      "n_total_visits": 30,
+      "n_usable_visits": 24,
+      "span_hr": 2.9604,
+      "support_map_summary": {
+        "n1_center_n_contrib": 24,
+        "n1_5x5_min_max_contrib": [
+          24,
+          24
+        ],
+        "n1_center_sum_invvar": 0.029,
+        "n2_center_n_contrib": 6,
+        "n2_5x5_min_max_contrib": [
+          6,
+          6
+        ],
+        "n2_center_sum_invvar": 0.008
+      },
+      "visits": [
+        {
+          "visit": 874,
+          "mjd_utc": 56743.2942748,
+          "usable": true
+        },
+        {
+          "visit": 876,
+          "mjd_utc": 56743.2995777,
+          "usable": false
+        },
+        {
+          "visit": 878,
+          "mjd_utc": 56743.304268,
+          "usable": true
+        },
+        {
+          "visit": 880,
+          "mjd_utc": 56743.3086117,
+          "usable": true
+        },
+        {
+          "visit": 882,
+          "mjd_utc": 56743.3134127,
+          "usable": true
+        },
+        {
+          "visit": 888,
+          "mjd_utc": 56743.3191089,
+          "usable": true
+        },
+        {
+          "visit": 890,
+          "mjd_utc": 56743.322405,
+          "usable": false
+        },
+        {
+          "visit": 892,
+          "mjd_utc": 56743.3257014,
+          "usable": true
+        },
+        {
+          "visit": 894,
+          "mjd_utc": 56743.3289974,
+          "usable": true
+        },
+        {
+          "visit": 898,
+          "mjd_utc": 56743.3361971,
+          "usable": true
+        },
+        {
+          "visit": 900,
+          "mjd_utc": 56743.3395689,
+          "usable": false
+        },
+        {
+          "visit": 902,
+          "mjd_utc": 56743.3428532,
+          "usable": true
+        },
+        {
+          "visit": 904,
+          "mjd_utc": 56743.346172,
+          "usable": true
+        },
+        {
+          "visit": 906,
+          "mjd_utc": 56743.3494664,
+          "usable": true
+        },
+        {
+          "visit": 908,
+          "mjd_utc": 56743.353392,
+          "usable": true
+        },
+        {
+          "visit": 910,
+          "mjd_utc": 56743.3566905,
+          "usable": false
+        },
+        {
+          "visit": 914,
+          "mjd_utc": 56743.3631773,
+          "usable": true
+        },
+        {
+          "visit": 916,
+          "mjd_utc": 56743.3665199,
+          "usable": true
+        },
+        {
+          "visit": 918,
+          "mjd_utc": 56743.3698279,
+          "usable": true
+        },
+        {
+          "visit": 920,
+          "mjd_utc": 56743.3731556,
+          "usable": true
+        },
+        {
+          "visit": 922,
+          "mjd_utc": 56743.3764911,
+          "usable": true
+        },
+        {
+          "visit": 924,
+          "mjd_utc": 56743.3797557,
+          "usable": true
+        },
+        {
+          "visit": 926,
+          "mjd_utc": 56743.38301,
+          "usable": true
+        },
+        {
+          "visit": 928,
+          "mjd_utc": 56743.3863358,
+          "usable": false
+        },
+        {
+          "visit": 932,
+          "mjd_utc": 56743.393609,
+          "usable": true
+        },
+        {
+          "visit": 936,
+          "mjd_utc": 56743.4001392,
+          "usable": true
+        },
+        {
+          "visit": 938,
+          "mjd_utc": 56743.4034583,
+          "usable": true
+        },
+        {
+          "visit": 942,
+          "mjd_utc": 56743.4110154,
+          "usable": true
+        },
+        {
+          "visit": 944,
+          "mjd_utc": 56743.4143376,
+          "usable": false
+        },
+        {
+          "visit": 946,
+          "mjd_utc": 56743.417625,
+          "usable": true
+        }
+      ]
+    },
+    {
+      "row_id": "T09-COS1401-N2",
+      "trkSub": "COS1401",
+      "cand_id": "HSC-COS14-01",
+      "stn": "T09",
+      "patch": "3,5",
+      "night": 2,
+      "obsTime_midrange_utc": "2014-03-28T11:44:05.58Z",
+      "obsTime_valid_mean_utc": "2014-03-28T11:47:40.20Z",
+      "valid_mean_minus_midrange_sec": 214.62,
+      "epoch_convention": "Night UTC midrange at which moving shift-and-stack trajectory is evaluated; equal-weight nanmedian stack across usable visits; per-pixel contributing-visit counts and Stage-1 inverse-variance weights archived in pillar1_cosmos_stamps.npz.",
+      "solar_alt_deg": -60.24,
+      "n_total_visits": 8,
+      "n_usable_visits": 6,
+      "span_hr": 0.8988,
+      "support_map_summary": {
+        "n1_center_n_contrib": 24,
+        "n1_5x5_min_max_contrib": [
+          24,
+          24
+        ],
+        "n1_center_sum_invvar": 0.029,
+        "n2_center_n_contrib": 6,
+        "n2_5x5_min_max_contrib": [
+          6,
+          6
+        ],
+        "n2_center_sum_invvar": 0.008
+      },
+      "visits": [
+        {
+          "visit": 1228,
+          "mjd_utc": 56744.4702281,
+          "usable": false
+        },
+        {
+          "visit": 1230,
+          "mjd_utc": 56744.4738778,
+          "usable": true
+        },
+        {
+          "visit": 1232,
+          "mjd_utc": 56744.4775124,
+          "usable": true
+        },
+        {
+          "visit": 1238,
+          "mjd_utc": 56744.488971,
+          "usable": true
+        },
+        {
+          "visit": 1240,
+          "mjd_utc": 56744.4926694,
+          "usable": false
+        },
+        {
+          "visit": 1242,
+          "mjd_utc": 56744.4965971,
+          "usable": true
+        },
+        {
+          "visit": 1246,
+          "mjd_utc": 56744.5039878,
+          "usable": true
+        },
+        {
+          "visit": 1248,
+          "mjd_utc": 56744.507679,
+          "usable": true
+        }
+      ]
+    },
+    {
+      "row_id": "T09-COS1402-N1",
+      "trkSub": "COS1402",
+      "cand_id": "HSC-COS14-02",
+      "stn": "T09",
+      "patch": "5,3",
+      "night": 1,
+      "obsTime_midrange_utc": "2014-03-27T08:32:34.07Z",
+      "obsTime_valid_mean_utc": "2014-03-27T08:37:32.09Z",
+      "valid_mean_minus_midrange_sec": 298.03,
+      "epoch_convention": "Night UTC midrange at which moving shift-and-stack trajectory is evaluated; equal-weight nanmedian stack across usable visits; per-pixel contributing-visit counts and Stage-1 inverse-variance weights archived in pillar1_cosmos_stamps.npz.",
+      "solar_alt_deg": -54.17,
+      "n_total_visits": 30,
+      "n_usable_visits": 27,
+      "span_hr": 2.9604,
+      "support_map_summary": {
+        "n1_center_n_contrib": 27,
+        "n1_5x5_min_max_contrib": [
+          27,
+          27
+        ],
+        "n1_center_sum_invvar": 0.038,
+        "n2_center_n_contrib": 6,
+        "n2_5x5_min_max_contrib": [
+          6,
+          6
+        ],
+        "n2_center_sum_invvar": 0.01
+      },
+      "visits": [
+        {
+          "visit": 874,
+          "mjd_utc": 56743.2942748,
+          "usable": true
+        },
+        {
+          "visit": 876,
+          "mjd_utc": 56743.2995777,
+          "usable": true
+        },
+        {
+          "visit": 878,
+          "mjd_utc": 56743.304268,
+          "usable": true
+        },
+        {
+          "visit": 880,
+          "mjd_utc": 56743.3086117,
+          "usable": true
+        },
+        {
+          "visit": 882,
+          "mjd_utc": 56743.3134127,
+          "usable": false
+        },
+        {
+          "visit": 888,
+          "mjd_utc": 56743.3191089,
+          "usable": false
+        },
+        {
+          "visit": 890,
+          "mjd_utc": 56743.322405,
+          "usable": true
+        },
+        {
+          "visit": 892,
+          "mjd_utc": 56743.3257014,
+          "usable": true
+        },
+        {
+          "visit": 894,
+          "mjd_utc": 56743.3289974,
+          "usable": true
+        },
+        {
+          "visit": 898,
+          "mjd_utc": 56743.3361971,
+          "usable": true
+        },
+        {
+          "visit": 900,
+          "mjd_utc": 56743.3395689,
+          "usable": true
+        },
+        {
+          "visit": 902,
+          "mjd_utc": 56743.3428532,
+          "usable": false
+        },
+        {
+          "visit": 904,
+          "mjd_utc": 56743.346172,
+          "usable": true
+        },
+        {
+          "visit": 906,
+          "mjd_utc": 56743.3494664,
+          "usable": true
+        },
+        {
+          "visit": 908,
+          "mjd_utc": 56743.353392,
+          "usable": true
+        },
+        {
+          "visit": 910,
+          "mjd_utc": 56743.3566905,
+          "usable": true
+        },
+        {
+          "visit": 914,
+          "mjd_utc": 56743.3631773,
+          "usable": true
+        },
+        {
+          "visit": 916,
+          "mjd_utc": 56743.3665199,
+          "usable": true
+        },
+        {
+          "visit": 918,
+          "mjd_utc": 56743.3698279,
+          "usable": true
+        },
+        {
+          "visit": 920,
+          "mjd_utc": 56743.3731556,
+          "usable": true
+        },
+        {
+          "visit": 922,
+          "mjd_utc": 56743.3764911,
+          "usable": true
+        },
+        {
+          "visit": 924,
+          "mjd_utc": 56743.3797557,
+          "usable": true
+        },
+        {
+          "visit": 926,
+          "mjd_utc": 56743.38301,
+          "usable": true
+        },
+        {
+          "visit": 928,
+          "mjd_utc": 56743.3863358,
+          "usable": true
+        },
+        {
+          "visit": 932,
+          "mjd_utc": 56743.393609,
+          "usable": true
+        },
+        {
+          "visit": 936,
+          "mjd_utc": 56743.4001392,
+          "usable": true
+        },
+        {
+          "visit": 938,
+          "mjd_utc": 56743.4034583,
+          "usable": true
+        },
+        {
+          "visit": 942,
+          "mjd_utc": 56743.4110154,
+          "usable": true
+        },
+        {
+          "visit": 944,
+          "mjd_utc": 56743.4143376,
+          "usable": true
+        },
+        {
+          "visit": 946,
+          "mjd_utc": 56743.417625,
+          "usable": true
+        }
+      ]
+    },
+    {
+      "row_id": "T09-COS1402-N2",
+      "trkSub": "COS1402",
+      "cand_id": "HSC-COS14-02",
+      "stn": "T09",
+      "patch": "5,3",
+      "night": 2,
+      "obsTime_midrange_utc": "2014-03-28T11:44:05.58Z",
+      "obsTime_valid_mean_utc": "2014-03-28T11:37:44.35Z",
+      "valid_mean_minus_midrange_sec": -381.23,
+      "epoch_convention": "Night UTC midrange at which moving shift-and-stack trajectory is evaluated; equal-weight nanmedian stack across usable visits; per-pixel contributing-visit counts and Stage-1 inverse-variance weights archived in pillar1_cosmos_stamps.npz.",
+      "solar_alt_deg": -60.24,
+      "n_total_visits": 8,
+      "n_usable_visits": 6,
+      "span_hr": 0.8988,
+      "support_map_summary": {
+        "n1_center_n_contrib": 27,
+        "n1_5x5_min_max_contrib": [
+          27,
+          27
+        ],
+        "n1_center_sum_invvar": 0.038,
+        "n2_center_n_contrib": 6,
+        "n2_5x5_min_max_contrib": [
+          6,
+          6
+        ],
+        "n2_center_sum_invvar": 0.01
+      },
+      "visits": [
+        {
+          "visit": 1228,
+          "mjd_utc": 56744.4702281,
+          "usable": true
+        },
+        {
+          "visit": 1230,
+          "mjd_utc": 56744.4738778,
+          "usable": true
+        },
+        {
+          "visit": 1232,
+          "mjd_utc": 56744.4775124,
+          "usable": true
+        },
+        {
+          "visit": 1238,
+          "mjd_utc": 56744.488971,
+          "usable": true
+        },
+        {
+          "visit": 1240,
+          "mjd_utc": 56744.4926694,
+          "usable": true
+        },
+        {
+          "visit": 1242,
+          "mjd_utc": 56744.4965971,
+          "usable": false
+        },
+        {
+          "visit": 1246,
+          "mjd_utc": 56744.5039878,
+          "usable": true
+        },
+        {
+          "visit": 1248,
+          "mjd_utc": 56744.507679,
+          "usable": false
+        }
+      ]
+    },
+    {
+      "row_id": "T09-COS1403-N1",
+      "trkSub": "COS1403",
+      "cand_id": "HSC-COS14-03",
+      "stn": "T09",
+      "patch": "2,4",
+      "night": 1,
+      "obsTime_midrange_utc": "2014-03-27T08:32:34.07Z",
+      "obsTime_valid_mean_utc": "2014-03-27T08:27:08.28Z",
+      "valid_mean_minus_midrange_sec": -325.79,
+      "epoch_convention": "Night UTC midrange at which moving shift-and-stack trajectory is evaluated; equal-weight nanmedian stack across usable visits; per-pixel contributing-visit counts and Stage-1 inverse-variance weights archived in pillar1_cosmos_stamps.npz.",
+      "solar_alt_deg": -54.17,
+      "n_total_visits": 30,
+      "n_usable_visits": 22,
+      "span_hr": 2.9604,
+      "support_map_summary": {
+        "n1_center_n_contrib": 22,
+        "n1_5x5_min_max_contrib": [
+          22,
+          22
+        ],
+        "n1_center_sum_invvar": 0.021,
+        "n2_center_n_contrib": 7,
+        "n2_5x5_min_max_contrib": [
+          7,
+          7
+        ],
+        "n2_center_sum_invvar": 0.008
+      },
+      "visits": [
+        {
+          "visit": 874,
+          "mjd_utc": 56743.2942748,
+          "usable": true
+        },
+        {
+          "visit": 876,
+          "mjd_utc": 56743.2995777,
+          "usable": true
+        },
+        {
+          "visit": 878,
+          "mjd_utc": 56743.304268,
+          "usable": false
+        },
+        {
+          "visit": 880,
+          "mjd_utc": 56743.3086117,
+          "usable": true
+        },
+        {
+          "visit": 882,
+          "mjd_utc": 56743.3134127,
+          "usable": true
+        },
+        {
+          "visit": 888,
+          "mjd_utc": 56743.3191089,
+          "usable": true
+        },
+        {
+          "visit": 890,
+          "mjd_utc": 56743.322405,
+          "usable": true
+        },
+        {
+          "visit": 892,
+          "mjd_utc": 56743.3257014,
+          "usable": true
+        },
+        {
+          "visit": 894,
+          "mjd_utc": 56743.3289974,
+          "usable": true
+        },
+        {
+          "visit": 898,
+          "mjd_utc": 56743.3361971,
+          "usable": true
+        },
+        {
+          "visit": 900,
+          "mjd_utc": 56743.3395689,
+          "usable": true
+        },
+        {
+          "visit": 902,
+          "mjd_utc": 56743.3428532,
+          "usable": false
+        },
+        {
+          "visit": 904,
+          "mjd_utc": 56743.346172,
+          "usable": false
+        },
+        {
+          "visit": 906,
+          "mjd_utc": 56743.3494664,
+          "usable": true
+        },
+        {
+          "visit": 908,
+          "mjd_utc": 56743.353392,
+          "usable": false
+        },
+        {
+          "visit": 910,
+          "mjd_utc": 56743.3566905,
+          "usable": true
+        },
+        {
+          "visit": 914,
+          "mjd_utc": 56743.3631773,
+          "usable": true
+        },
+        {
+          "visit": 916,
+          "mjd_utc": 56743.3665199,
+          "usable": true
+        },
+        {
+          "visit": 918,
+          "mjd_utc": 56743.3698279,
+          "usable": true
+        },
+        {
+          "visit": 920,
+          "mjd_utc": 56743.3731556,
+          "usable": false
+        },
+        {
+          "visit": 922,
+          "mjd_utc": 56743.3764911,
+          "usable": true
+        },
+        {
+          "visit": 924,
+          "mjd_utc": 56743.3797557,
+          "usable": true
+        },
+        {
+          "visit": 926,
+          "mjd_utc": 56743.38301,
+          "usable": true
+        },
+        {
+          "visit": 928,
+          "mjd_utc": 56743.3863358,
+          "usable": true
+        },
+        {
+          "visit": 932,
+          "mjd_utc": 56743.393609,
+          "usable": false
+        },
+        {
+          "visit": 936,
+          "mjd_utc": 56743.4001392,
+          "usable": false
+        },
+        {
+          "visit": 938,
+          "mjd_utc": 56743.4034583,
+          "usable": true
+        },
+        {
+          "visit": 942,
+          "mjd_utc": 56743.4110154,
+          "usable": true
+        },
+        {
+          "visit": 944,
+          "mjd_utc": 56743.4143376,
+          "usable": true
+        },
+        {
+          "visit": 946,
+          "mjd_utc": 56743.417625,
+          "usable": false
+        }
+      ]
+    },
+    {
+      "row_id": "T09-COS1403-N2",
+      "trkSub": "COS1403",
+      "cand_id": "HSC-COS14-03",
+      "stn": "T09",
+      "patch": "2,4",
+      "night": 2,
+      "obsTime_midrange_utc": "2014-03-28T11:44:05.58Z",
+      "obsTime_valid_mean_utc": "2014-03-28T11:40:13.15Z",
+      "valid_mean_minus_midrange_sec": -232.42,
+      "epoch_convention": "Night UTC midrange at which moving shift-and-stack trajectory is evaluated; equal-weight nanmedian stack across usable visits; per-pixel contributing-visit counts and Stage-1 inverse-variance weights archived in pillar1_cosmos_stamps.npz.",
+      "solar_alt_deg": -60.24,
+      "n_total_visits": 8,
+      "n_usable_visits": 7,
+      "span_hr": 0.8988,
+      "support_map_summary": {
+        "n1_center_n_contrib": 22,
+        "n1_5x5_min_max_contrib": [
+          22,
+          22
+        ],
+        "n1_center_sum_invvar": 0.021,
+        "n2_center_n_contrib": 7,
+        "n2_5x5_min_max_contrib": [
+          7,
+          7
+        ],
+        "n2_center_sum_invvar": 0.008
+      },
+      "visits": [
+        {
+          "visit": 1228,
+          "mjd_utc": 56744.4702281,
+          "usable": true
+        },
+        {
+          "visit": 1230,
+          "mjd_utc": 56744.4738778,
+          "usable": true
+        },
+        {
+          "visit": 1232,
+          "mjd_utc": 56744.4775124,
+          "usable": true
+        },
+        {
+          "visit": 1238,
+          "mjd_utc": 56744.488971,
+          "usable": true
+        },
+        {
+          "visit": 1240,
+          "mjd_utc": 56744.4926694,
+          "usable": true
+        },
+        {
+          "visit": 1242,
+          "mjd_utc": 56744.4965971,
+          "usable": true
+        },
+        {
+          "visit": 1246,
+          "mjd_utc": 56744.5039878,
+          "usable": true
+        },
+        {
+          "visit": 1248,
+          "mjd_utc": 56744.507679,
+          "usable": false
+        }
+      ]
+    },
+    {
+      "row_id": "T09-COS1405-N1",
+      "trkSub": "COS1405",
+      "cand_id": "HSC-COS14-05",
+      "stn": "T09",
+      "patch": "2,4",
+      "night": 1,
+      "obsTime_midrange_utc": "2014-03-27T08:32:34.07Z",
+      "obsTime_valid_mean_utc": "2014-03-27T08:32:03.01Z",
+      "valid_mean_minus_midrange_sec": -31.05,
+      "epoch_convention": "Night UTC midrange at which moving shift-and-stack trajectory is evaluated; equal-weight nanmedian stack across usable visits; per-pixel contributing-visit counts and Stage-1 inverse-variance weights archived in pillar1_cosmos_stamps.npz.",
+      "solar_alt_deg": -54.17,
+      "n_total_visits": 30,
+      "n_usable_visits": 28,
+      "span_hr": 2.9604,
+      "support_map_summary": {
+        "n1_center_n_contrib": 28,
+        "n1_5x5_min_max_contrib": [
+          28,
+          28
+        ],
+        "n1_center_sum_invvar": 0.027,
+        "n2_center_n_contrib": 7,
+        "n2_5x5_min_max_contrib": [
+          7,
+          7
+        ],
+        "n2_center_sum_invvar": 0.008
+      },
+      "visits": [
+        {
+          "visit": 874,
+          "mjd_utc": 56743.2942748,
+          "usable": true
+        },
+        {
+          "visit": 876,
+          "mjd_utc": 56743.2995777,
+          "usable": true
+        },
+        {
+          "visit": 878,
+          "mjd_utc": 56743.304268,
+          "usable": true
+        },
+        {
+          "visit": 880,
+          "mjd_utc": 56743.3086117,
+          "usable": true
+        },
+        {
+          "visit": 882,
+          "mjd_utc": 56743.3134127,
+          "usable": true
+        },
+        {
+          "visit": 888,
+          "mjd_utc": 56743.3191089,
+          "usable": true
+        },
+        {
+          "visit": 890,
+          "mjd_utc": 56743.322405,
+          "usable": true
+        },
+        {
+          "visit": 892,
+          "mjd_utc": 56743.3257014,
+          "usable": true
+        },
+        {
+          "visit": 894,
+          "mjd_utc": 56743.3289974,
+          "usable": true
+        },
+        {
+          "visit": 898,
+          "mjd_utc": 56743.3361971,
+          "usable": true
+        },
+        {
+          "visit": 900,
+          "mjd_utc": 56743.3395689,
+          "usable": true
+        },
+        {
+          "visit": 902,
+          "mjd_utc": 56743.3428532,
+          "usable": true
+        },
+        {
+          "visit": 904,
+          "mjd_utc": 56743.346172,
+          "usable": true
+        },
+        {
+          "visit": 906,
+          "mjd_utc": 56743.3494664,
+          "usable": false
+        },
+        {
+          "visit": 908,
+          "mjd_utc": 56743.353392,
+          "usable": true
+        },
+        {
+          "visit": 910,
+          "mjd_utc": 56743.3566905,
+          "usable": true
+        },
+        {
+          "visit": 914,
+          "mjd_utc": 56743.3631773,
+          "usable": true
+        },
+        {
+          "visit": 916,
+          "mjd_utc": 56743.3665199,
+          "usable": true
+        },
+        {
+          "visit": 918,
+          "mjd_utc": 56743.3698279,
+          "usable": true
+        },
+        {
+          "visit": 920,
+          "mjd_utc": 56743.3731556,
+          "usable": false
+        },
+        {
+          "visit": 922,
+          "mjd_utc": 56743.3764911,
+          "usable": true
+        },
+        {
+          "visit": 924,
+          "mjd_utc": 56743.3797557,
+          "usable": true
+        },
+        {
+          "visit": 926,
+          "mjd_utc": 56743.38301,
+          "usable": true
+        },
+        {
+          "visit": 928,
+          "mjd_utc": 56743.3863358,
+          "usable": true
+        },
+        {
+          "visit": 932,
+          "mjd_utc": 56743.393609,
+          "usable": true
+        },
+        {
+          "visit": 936,
+          "mjd_utc": 56743.4001392,
+          "usable": true
+        },
+        {
+          "visit": 938,
+          "mjd_utc": 56743.4034583,
+          "usable": true
+        },
+        {
+          "visit": 942,
+          "mjd_utc": 56743.4110154,
+          "usable": true
+        },
+        {
+          "visit": 944,
+          "mjd_utc": 56743.4143376,
+          "usable": true
+        },
+        {
+          "visit": 946,
+          "mjd_utc": 56743.417625,
+          "usable": true
+        }
+      ]
+    },
+    {
+      "row_id": "T09-COS1405-N2",
+      "trkSub": "COS1405",
+      "cand_id": "HSC-COS14-05",
+      "stn": "T09",
+      "patch": "2,4",
+      "night": 2,
+      "obsTime_midrange_utc": "2014-03-28T11:44:05.58Z",
+      "obsTime_valid_mean_utc": "2014-03-28T11:40:58.71Z",
+      "valid_mean_minus_midrange_sec": -186.87,
+      "epoch_convention": "Night UTC midrange at which moving shift-and-stack trajectory is evaluated; equal-weight nanmedian stack across usable visits; per-pixel contributing-visit counts and Stage-1 inverse-variance weights archived in pillar1_cosmos_stamps.npz.",
+      "solar_alt_deg": -60.24,
+      "n_total_visits": 8,
+      "n_usable_visits": 7,
+      "span_hr": 0.8988,
+      "support_map_summary": {
+        "n1_center_n_contrib": 28,
+        "n1_5x5_min_max_contrib": [
+          28,
+          28
+        ],
+        "n1_center_sum_invvar": 0.027,
+        "n2_center_n_contrib": 7,
+        "n2_5x5_min_max_contrib": [
+          7,
+          7
+        ],
+        "n2_center_sum_invvar": 0.008
+      },
+      "visits": [
+        {
+          "visit": 1228,
+          "mjd_utc": 56744.4702281,
+          "usable": true
+        },
+        {
+          "visit": 1230,
+          "mjd_utc": 56744.4738778,
+          "usable": true
+        },
+        {
+          "visit": 1232,
+          "mjd_utc": 56744.4775124,
+          "usable": true
+        },
+        {
+          "visit": 1238,
+          "mjd_utc": 56744.488971,
+          "usable": true
+        },
+        {
+          "visit": 1240,
+          "mjd_utc": 56744.4926694,
+          "usable": true
+        },
+        {
+          "visit": 1242,
+          "mjd_utc": 56744.4965971,
+          "usable": true
+        },
+        {
+          "visit": 1246,
+          "mjd_utc": 56744.5039878,
+          "usable": false
+        },
+        {
+          "visit": 1248,
+          "mjd_utc": 56744.507679,
+          "usable": true
+        }
+      ]
+    }
+  ]
+}
